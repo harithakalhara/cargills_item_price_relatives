@@ -1,0 +1,1803 @@
+Day,Category,n_items,GPI,used_in_overall
+2026-07-29,Baby Products,14,100.0,False
+2026-07-29,Bakery,26,100.0,True
+2026-07-29,Beverages,139,100.0,True
+2026-07-29,Cooking Essentials,163,100.0182,True
+2026-07-29,Dairy,226,99.9196,True
+2026-07-29,Food Cupboard,377,100.1353,True
+2026-07-29,Fruits,38,100.0,True
+2026-07-29,Household,19,100.0,True
+2026-07-29,Meats,115,100.0,True
+2026-07-29,Rice,64,100.0,True
+2026-07-29,Seafood,24,100.0,True
+2026-07-29,Snacks & Confectionery,381,100.0,True
+2026-07-29,Vegetables,94,100.0,True
+2026-07-30,Baby Products,14,100.0,False
+2026-07-30,Bakery,26,100.5167,True
+2026-07-30,Beverages,139,100.0,True
+2026-07-30,Cooking Essentials,163,100.0,True
+2026-07-30,Dairy,225,99.9771,True
+2026-07-30,Food Cupboard,377,100.1885,True
+2026-07-30,Fruits,38,101.4203,True
+2026-07-30,Household,19,100.0,True
+2026-07-30,Meats,115,100.0,True
+2026-07-30,Rice,64,100.0,True
+2026-07-30,Seafood,24,100.0,True
+2026-07-30,Snacks & Confectionery,381,100.2184,True
+2026-07-30,Vegetables,94,100.1121,True
+2026-07-31,Baby Products,14,100.0,False
+2026-07-31,Bakery,26,99.6577,True
+2026-07-31,Beverages,139,100.4954,True
+2026-07-31,Dairy,225,100.0509,True
+2026-07-31,Fruits,37,102.5319,True
+2026-07-31,Household,19,100.0,True
+2026-07-31,Meats,115,100.0,True
+2026-07-31,Rice,64,100.0,True
+2026-07-31,Seafood,24,100.0,True
+2026-07-31,Snacks & Confectionery,381,100.3347,True
+2026-07-31,Vegetables,94,99.9336,True
+2026-08-01,Baby Products,14,99.936,False
+2026-08-01,Bakery,26,101.383,True
+2026-08-01,Beverages,139,100.103,True
+2026-08-01,Cooking Essentials,162,100.5208,True
+2026-08-01,Dairy,225,100.855,True
+2026-08-01,Fruits,37,102.0583,True
+2026-08-01,Household,19,100.0,True
+2026-08-01,Meats,115,98.867,True
+2026-08-01,Rice,64,99.765,True
+2026-08-01,Seafood,24,102.1513,True
+2026-08-01,Snacks & Confectionery,381,100.3527,True
+2026-08-01,Vegetables,94,98.1268,True
+2026-08-02,Baby Products,14,99.936,False
+2026-08-02,Bakery,26,101.383,True
+2026-08-02,Beverages,139,100.492,True
+2026-08-02,Cooking Essentials,163,100.38,True
+2026-08-02,Dairy,226,100.8512,True
+2026-08-02,Food Cupboard,377,101.0651,True
+2026-08-02,Fruits,37,102.0583,True
+2026-08-02,Household,19,100.0,True
+2026-08-02,Meats,115,98.867,True
+2026-08-02,Rice,64,99.765,True
+2026-08-02,Seafood,24,102.1513,True
+2026-08-02,Snacks & Confectionery,381,100.3527,True
+2026-08-02,Vegetables,94,98.1268,True
+2026-08-03,Bakery,26,101.383,True
+2026-08-03,Beverages,139,100.5262,True
+2026-08-03,Cooking Essentials,163,101.0079,True
+2026-08-03,Food Cupboard,377,101.0615,True
+2026-08-03,Household,19,100.0,True
+2026-08-03,Meats,115,98.867,True
+2026-08-03,Rice,64,99.7412,True
+2026-08-03,Seafood,24,102.1513,True
+2026-08-03,Snacks & Confectionery,381,100.3874,True
+2026-08-04,Baby Products,14,99.936,False
+2026-08-04,Bakery,26,101.383,True
+2026-08-04,Beverages,139,100.5262,True
+2026-08-04,Cooking Essentials,163,101.0079,True
+2026-08-04,Dairy,226,100.7078,True
+2026-08-04,Food Cupboard,377,101.0651,True
+2026-08-04,Fruits,37,102.6954,True
+2026-08-04,Household,19,100.0,True
+2026-08-04,Meats,115,98.867,True
+2026-08-04,Rice,64,99.765,True
+2026-08-04,Seafood,24,102.1513,True
+2026-08-04,Snacks & Confectionery,381,100.3874,True
+2026-08-04,Vegetables,92,98.4391,True
+2026-08-05,Baby Products,14,99.936,False
+2026-08-05,Bakery,26,101.383,True
+2026-08-05,Beverages,139,100.7405,True
+2026-08-05,Cooking Essentials,163,101.0079,True
+2026-08-05,Dairy,226,100.6997,True
+2026-08-05,Food Cupboard,377,101.0651,True
+2026-08-05,Fruits,37,103.6112,True
+2026-08-05,Household,19,100.0,True
+2026-08-05,Meats,115,98.867,True
+2026-08-05,Rice,64,99.765,True
+2026-08-05,Seafood,24,102.1513,True
+2026-08-05,Snacks & Confectionery,381,100.3874,True
+2026-08-05,Vegetables,92,98.1031,True
+2026-08-06,Baby Products,14,99.936,False
+2026-08-06,Bakery,26,101.383,True
+2026-08-06,Beverages,138,100.8242,True
+2026-08-06,Cooking Essentials,163,101.0079,True
+2026-08-06,Dairy,225,100.8448,True
+2026-08-06,Food Cupboard,377,101.1299,True
+2026-08-06,Fruits,37,103.6112,True
+2026-08-06,Household,19,100.0,True
+2026-08-06,Meats,115,98.867,True
+2026-08-06,Rice,64,99.7412,True
+2026-08-06,Seafood,24,102.1513,True
+2026-08-06,Snacks & Confectionery,381,100.3874,True
+2026-08-06,Vegetables,92,97.936,True
+2026-08-07,Baby Products,14,99.936,False
+2026-08-07,Bakery,26,102.2569,True
+2026-08-07,Beverages,138,100.4969,True
+2026-08-07,Cooking Essentials,163,100.7871,True
+2026-08-07,Dairy,225,100.8956,True
+2026-08-07,Food Cupboard,377,100.9945,True
+2026-08-07,Fruits,37,103.9225,True
+2026-08-07,Household,19,100.0,True
+2026-08-07,Meats,115,98.867,True
+2026-08-07,Rice,64,99.7412,True
+2026-08-07,Seafood,24,102.1513,True
+2026-08-07,Snacks & Confectionery,381,100.3953,True
+2026-08-07,Vegetables,91,98.2771,True
+2026-08-08,Baby Products,14,99.936,False
+2026-08-08,Bakery,26,102.2569,True
+2026-08-08,Beverages,138,100.2159,True
+2026-08-08,Cooking Essentials,163,100.7871,True
+2026-08-08,Dairy,225,100.8956,True
+2026-08-08,Food Cupboard,377,100.992,True
+2026-08-08,Fruits,37,102.7804,True
+2026-08-08,Household,19,100.0,True
+2026-08-08,Meats,115,98.867,True
+2026-08-08,Rice,64,99.723,True
+2026-08-08,Seafood,24,102.1513,True
+2026-08-08,Snacks & Confectionery,381,100.3953,True
+2026-08-08,Vegetables,91,97.38,True
+2026-08-09,Baby Products,14,99.936,False
+2026-08-09,Bakery,26,102.2569,True
+2026-08-09,Beverages,138,100.2159,True
+2026-08-09,Cooking Essentials,163,100.9336,True
+2026-08-09,Dairy,225,100.7793,True
+2026-08-09,Food Cupboard,377,100.992,True
+2026-08-09,Fruits,37,102.7804,True
+2026-08-09,Household,19,100.0,True
+2026-08-09,Meats,115,98.867,True
+2026-08-09,Rice,64,99.723,True
+2026-08-09,Seafood,24,102.1513,True
+2026-08-09,Snacks & Confectionery,381,100.3953,True
+2026-08-09,Vegetables,91,97.38,True
+2026-08-10,Baby Products,14,99.936,False
+2026-08-10,Bakery,26,102.2569,True
+2026-08-10,Beverages,138,100.2159,True
+2026-08-10,Cooking Essentials,163,100.9336,True
+2026-08-10,Dairy,225,100.7992,True
+2026-08-10,Food Cupboard,377,101.0449,True
+2026-08-10,Fruits,37,102.6756,True
+2026-08-10,Household,19,100.0,True
+2026-08-10,Meats,115,98.867,True
+2026-08-10,Rice,64,99.723,True
+2026-08-10,Seafood,24,102.1513,True
+2026-08-10,Snacks & Confectionery,381,100.3953,True
+2026-08-10,Vegetables,91,97.2049,True
+2026-08-11,Baby Products,14,99.936,False
+2026-08-11,Bakery,26,102.2569,True
+2026-08-11,Beverages,138,100.2159,True
+2026-08-11,Cooking Essentials,162,101.4975,True
+2026-08-11,Dairy,225,100.9809,True
+2026-08-11,Food Cupboard,374,101.4079,True
+2026-08-11,Fruits,37,104.0024,True
+2026-08-11,Household,19,100.0,True
+2026-08-11,Meats,114,98.8572,True
+2026-08-11,Rice,64,100.0441,True
+2026-08-11,Seafood,24,102.1513,True
+2026-08-11,Snacks & Confectionery,380,101.6528,True
+2026-08-11,Vegetables,91,97.1805,True
+2026-08-12,Baby Products,14,99.936,False
+2026-08-12,Bakery,26,102.2569,True
+2026-08-12,Beverages,138,100.2159,True
+2026-08-12,Cooking Essentials,163,100.7871,True
+2026-08-12,Dairy,225,100.8956,True
+2026-08-12,Food Cupboard,377,100.992,True
+2026-08-12,Fruits,37,102.7804,True
+2026-08-12,Household,19,100.0,True
+2026-08-12,Meats,115,98.867,True
+2026-08-12,Rice,64,99.723,True
+2026-08-12,Seafood,24,102.1513,True
+2026-08-12,Snacks & Confectionery,381,100.3953,True
+2026-08-12,Vegetables,91,97.38,True
+2026-08-13,Baby Products,14,99.936,False
+2026-08-13,Bakery,24,102.4473,True
+2026-08-13,Beverages,138,100.6081,True
+2026-08-13,Cooking Essentials,162,101.5246,True
+2026-08-13,Dairy,223,101.0556,True
+2026-08-13,Food Cupboard,373,101.3595,True
+2026-08-13,Fruits,37,104.1085,True
+2026-08-13,Household,19,100.0,True
+2026-08-13,Meats,114,98.8572,True
+2026-08-13,Rice,64,100.0729,True
+2026-08-13,Seafood,24,102.1513,True
+2026-08-13,Snacks & Confectionery,380,101.6528,True
+2026-08-13,Vegetables,91,100.162,True
+2026-08-14,Baby Products,14,99.936,False
+2026-08-14,Bakery,24,102.4473,True
+2026-08-14,Beverages,135,98.7298,True
+2026-08-14,Cooking Essentials,162,99.9143,True
+2026-08-14,Dairy,224,100.316,True
+2026-08-14,Food Cupboard,372,100.1412,True
+2026-08-14,Fruits,34,103.4968,True
+2026-08-14,Household,19,100.0,True
+2026-08-14,Meats,114,99.4285,True
+2026-08-14,Rice,64,98.7653,True
+2026-08-14,Seafood,24,100.2693,True
+2026-08-14,Snacks & Confectionery,379,101.4395,True
+2026-08-14,Vegetables,91,101.6611,True
+2026-08-15,Baby Products,14,99.936,False
+2026-08-15,Bakery,24,102.4473,True
+2026-08-15,Beverages,136,98.8548,True
+2026-08-15,Cooking Essentials,162,100.0668,True
+2026-08-15,Dairy,223,100.3728,True
+2026-08-15,Food Cupboard,373,100.5989,True
+2026-08-15,Fruits,35,103.7394,True
+2026-08-15,Household,19,100.0,True
+2026-08-15,Meats,114,99.4285,True
+2026-08-15,Rice,64,98.7653,True
+2026-08-15,Seafood,24,100.2693,True
+2026-08-15,Snacks & Confectionery,380,101.5125,True
+2026-08-16,Baby Products,14,99.936,False
+2026-08-16,Bakery,24,102.4473,True
+2026-08-16,Beverages,138,99.2953,True
+2026-08-16,Cooking Essentials,162,101.1261,True
+2026-08-16,Dairy,224,100.2473,True
+2026-08-16,Food Cupboard,373,101.2913,True
+2026-08-16,Fruits,37,103.262,True
+2026-08-16,Household,19,100.0,True
+2026-08-16,Meats,114,99.4285,True
+2026-08-16,Rice,64,98.7173,True
+2026-08-16,Seafood,24,100.2693,True
+2026-08-16,Snacks & Confectionery,380,101.7088,True
+2026-08-16,Vegetables,91,98.6256,True
+2026-08-17,Baby Products,14,99.936,False
+2026-08-17,Bakery,24,102.4473,True
+2026-08-17,Beverages,138,99.2953,True
+2026-08-17,Cooking Essentials,162,101.1261,True
+2026-08-17,Dairy,224,100.2473,True
+2026-08-17,Food Cupboard,373,101.2913,True
+2026-08-17,Fruits,37,103.262,True
+2026-08-17,Household,19,100.0,True
+2026-08-17,Meats,114,99.4285,True
+2026-08-17,Rice,64,98.7173,True
+2026-08-17,Seafood,24,100.2693,True
+2026-08-17,Snacks & Confectionery,380,101.7088,True
+2026-08-17,Vegetables,91,98.6256,True
+2026-08-18,Baby Products,14,99.936,False
+2026-08-18,Bakery,24,102.4473,True
+2026-08-18,Beverages,136,98.8548,True
+2026-08-18,Cooking Essentials,162,100.0668,True
+2026-08-18,Dairy,223,100.3728,True
+2026-08-18,Food Cupboard,373,100.5989,True
+2026-08-18,Fruits,35,103.7394,True
+2026-08-18,Household,19,100.0,True
+2026-08-18,Meats,114,99.4285,True
+2026-08-18,Rice,64,98.7653,True
+2026-08-18,Seafood,24,100.2693,True
+2026-08-18,Snacks & Confectionery,380,101.5125,True
+2026-08-19,Baby Products,14,99.936,False
+2026-08-19,Bakery,24,102.4473,True
+2026-08-19,Beverages,136,98.8548,True
+2026-08-19,Cooking Essentials,162,100.0668,True
+2026-08-19,Dairy,223,100.3728,True
+2026-08-19,Food Cupboard,373,100.5989,True
+2026-08-19,Fruits,35,103.7394,True
+2026-08-19,Household,19,100.0,True
+2026-08-19,Meats,114,99.4285,True
+2026-08-19,Rice,64,98.7653,True
+2026-08-19,Seafood,24,100.2693,True
+2026-08-19,Snacks & Confectionery,380,101.5125,True
+2026-08-20,Baby Products,14,99.936,False
+2026-08-20,Bakery,24,102.4473,True
+2026-08-20,Beverages,136,98.8548,True
+2026-08-20,Cooking Essentials,162,100.0668,True
+2026-08-20,Dairy,223,100.3728,True
+2026-08-20,Food Cupboard,373,100.5989,True
+2026-08-20,Fruits,35,103.7394,True
+2026-08-20,Household,19,100.0,True
+2026-08-20,Meats,114,99.4285,True
+2026-08-20,Rice,64,98.7653,True
+2026-08-20,Seafood,24,100.2693,True
+2026-08-20,Snacks & Confectionery,380,101.5125,True
+2026-08-21,Baby Products,14,99.936,False
+2026-08-21,Bakery,24,102.4473,True
+2026-08-21,Beverages,135,98.7298,True
+2026-08-21,Cooking Essentials,162,99.9143,True
+2026-08-21,Dairy,224,100.316,True
+2026-08-21,Food Cupboard,372,100.1412,True
+2026-08-21,Fruits,34,103.4968,True
+2026-08-21,Household,19,100.0,True
+2026-08-21,Meats,114,99.4285,True
+2026-08-21,Rice,64,98.7653,True
+2026-08-21,Seafood,24,100.2693,True
+2026-08-21,Snacks & Confectionery,379,101.4395,True
+2026-08-21,Vegetables,91,101.6611,True
+2026-08-22,Baby Products,14,99.936,False
+2026-08-22,Bakery,24,102.4473,True
+2026-08-22,Beverages,135,98.7298,True
+2026-08-22,Cooking Essentials,162,100.2141,True
+2026-08-22,Dairy,223,100.3174,True
+2026-08-22,Food Cupboard,372,100.1412,True
+2026-08-22,Fruits,34,102.0512,True
+2026-08-22,Household,19,100.0,True
+2026-08-22,Meats,114,99.4285,True
+2026-08-22,Rice,64,98.7116,True
+2026-08-22,Seafood,24,100.2693,True
+2026-08-22,Snacks & Confectionery,379,101.4395,True
+2026-08-22,Vegetables,91,98.484,True
+2026-08-23,Baby Products,14,99.936,False
+2026-08-23,Bakery,24,102.4473,True
+2026-08-23,Beverages,135,99.0769,True
+2026-08-23,Cooking Essentials,162,100.2141,True
+2026-08-23,Dairy,223,100.3174,True
+2026-08-23,Food Cupboard,372,100.1412,True
+2026-08-23,Fruits,34,102.0512,True
+2026-08-23,Household,19,100.0,True
+2026-08-23,Meats,114,99.4285,True
+2026-08-23,Rice,64,98.7116,True
+2026-08-23,Seafood,24,100.2693,True
+2026-08-23,Snacks & Confectionery,379,101.4395,True
+2026-08-23,Vegetables,91,98.484,True
+2026-08-24,Baby Products,14,99.936,False
+2026-08-24,Bakery,24,102.4473,True
+2026-08-24,Beverages,135,98.783,True
+2026-08-24,Cooking Essentials,162,100.2141,True
+2026-08-24,Dairy,223,100.3742,True
+2026-08-24,Food Cupboard,372,100.1498,True
+2026-08-24,Fruits,34,102.0512,True
+2026-08-24,Household,19,100.0,True
+2026-08-24,Meats,114,99.4285,True
+2026-08-24,Rice,64,98.7415,True
+2026-08-24,Seafood,24,100.2693,True
+2026-08-24,Snacks & Confectionery,379,101.4609,True
+2026-08-24,Vegetables,91,98.6782,True
+2026-08-25,Baby Products,14,99.936,False
+2026-08-25,Bakery,24,102.4473,True
+2026-08-25,Beverages,138,99.2953,True
+2026-08-25,Cooking Essentials,162,101.1261,True
+2026-08-25,Dairy,224,100.2473,True
+2026-08-25,Food Cupboard,373,101.2913,True
+2026-08-25,Fruits,37,103.262,True
+2026-08-25,Household,19,100.0,True
+2026-08-25,Meats,114,99.4285,True
+2026-08-25,Rice,64,98.7173,True
+2026-08-25,Seafood,24,100.2693,True
+2026-08-25,Snacks & Confectionery,380,101.7088,True
+2026-08-25,Vegetables,91,98.6256,True
+2026-08-26,Baby Products,14,99.936,False
+2026-08-26,Bakery,26,101.383,True
+2026-08-26,Beverages,138,100.8242,True
+2026-08-26,Cooking Essentials,163,101.0079,True
+2026-08-26,Dairy,225,100.8448,True
+2026-08-26,Food Cupboard,377,101.1299,True
+2026-08-26,Fruits,37,103.6112,True
+2026-08-26,Household,19,100.0,True
+2026-08-26,Meats,115,98.867,True
+2026-08-26,Rice,64,99.7412,True
+2026-08-26,Seafood,24,102.1513,True
+2026-08-26,Snacks & Confectionery,381,100.3874,True
+2026-08-26,Vegetables,92,97.936,True
+2026-08-27,Baby Products,14,99.936,False
+2026-08-27,Bakery,26,101.383,True
+2026-08-27,Beverages,138,100.8242,True
+2026-08-27,Cooking Essentials,163,101.0079,True
+2026-08-27,Dairy,225,100.8448,True
+2026-08-27,Food Cupboard,377,101.1299,True
+2026-08-27,Fruits,37,103.6112,True
+2026-08-27,Household,19,100.0,True
+2026-08-27,Meats,115,98.867,True
+2026-08-27,Rice,64,99.7412,True
+2026-08-27,Seafood,24,102.1513,True
+2026-08-27,Snacks & Confectionery,381,100.3874,True
+2026-08-27,Vegetables,92,97.936,True
+2026-08-28,Baby Products,14,99.936,False
+2026-08-28,Bakery,24,102.4473,True
+2026-08-28,Beverages,135,99.1782,True
+2026-08-28,Cooking Essentials,162,100.2655,True
+2026-08-28,Dairy,221,100.5321,True
+2026-08-28,Food Cupboard,372,100.3836,True
+2026-08-28,Fruits,35,104.5287,True
+2026-08-28,Household,19,100.0,True
+2026-08-28,Meats,114,99.3259,True
+2026-08-28,Rice,64,98.7653,True
+2026-08-28,Seafood,24,100.2693,True
+2026-08-28,Snacks & Confectionery,379,101.6789,True
+2026-08-28,Vegetables,91,100.4073,True
+2026-08-29,Baby Products,14,99.936,False
+2026-08-29,Bakery,24,102.4473,True
+2026-08-29,Beverages,135,99.1782,True
+2026-08-29,Cooking Essentials,162,100.2655,True
+2026-08-29,Dairy,221,100.5321,True
+2026-08-29,Food Cupboard,372,100.3836,True
+2026-08-29,Fruits,35,104.5287,True
+2026-08-29,Household,19,100.0,True
+2026-08-29,Meats,114,99.3259,True
+2026-08-29,Rice,64,98.7653,True
+2026-08-29,Seafood,24,100.2693,True
+2026-08-29,Snacks & Confectionery,379,101.6789,True
+2026-08-29,Vegetables,91,100.4073,True
+2026-08-30,Baby Products,14,99.936,False
+2026-08-30,Bakery,24,102.4473,True
+2026-08-30,Beverages,135,99.1782,True
+2026-08-30,Cooking Essentials,162,100.2655,True
+2026-08-30,Dairy,221,100.5321,True
+2026-08-30,Food Cupboard,372,100.3836,True
+2026-08-30,Fruits,35,104.5287,True
+2026-08-30,Household,19,100.0,True
+2026-08-30,Meats,114,99.3259,True
+2026-08-30,Rice,64,98.7653,True
+2026-08-30,Seafood,24,100.2693,True
+2026-08-30,Snacks & Confectionery,379,101.6789,True
+2026-08-30,Vegetables,91,100.4073,True
+2026-08-31,Baby Products,14,99.936,False
+2026-08-31,Bakery,24,102.4473,True
+2026-08-31,Beverages,135,99.1782,True
+2026-08-31,Cooking Essentials,162,100.2655,True
+2026-08-31,Dairy,221,100.5471,True
+2026-08-31,Food Cupboard,372,100.4512,True
+2026-08-31,Fruits,35,104.5287,True
+2026-08-31,Household,19,100.0,True
+2026-08-31,Meats,114,99.3259,True
+2026-08-31,Rice,64,98.7116,True
+2026-08-31,Seafood,24,100.2693,True
+2026-08-31,Snacks & Confectionery,379,101.6789,True
+2026-08-31,Vegetables,91,100.4073,True
+2026-09-01,Baby Products,14,99.5926,False
+2026-09-01,Bakery,24,102.4473,True
+2026-09-01,Beverages,135,100.9606,True
+2026-09-01,Cooking Essentials,161,101.4224,True
+2026-09-01,Dairy,221,100.5356,True
+2026-09-01,Food Cupboard,372,102.2006,True
+2026-09-01,Fruits,35,105.5475,True
+2026-09-01,Household,19,100.0,True
+2026-09-01,Meats,114,99.0223,True
+2026-09-01,Rice,64,99.5017,True
+2026-09-01,Seafood,24,102.1513,True
+2026-09-01,Snacks & Confectionery,379,102.5671,True
+2026-09-01,Vegetables,91,101.6544,True
+2026-09-02,Baby Products,14,99.5926,False
+2026-09-02,Bakery,24,102.4473,True
+2026-09-02,Beverages,135,100.9606,True
+2026-09-02,Cooking Essentials,161,101.4224,True
+2026-09-02,Dairy,221,100.5356,True
+2026-09-02,Food Cupboard,372,102.2006,True
+2026-09-02,Fruits,35,105.5475,True
+2026-09-02,Household,19,100.0,True
+2026-09-02,Meats,114,99.0223,True
+2026-09-02,Rice,64,99.5017,True
+2026-09-02,Seafood,24,102.1513,True
+2026-09-02,Snacks & Confectionery,379,102.5671,True
+2026-09-02,Vegetables,91,101.6544,True
+2026-09-03,Baby Products,14,99.936,False
+2026-09-03,Bakery,24,102.4473,True
+2026-09-03,Beverages,135,99.1782,True
+2026-09-03,Cooking Essentials,162,100.2655,True
+2026-09-03,Dairy,221,100.5321,True
+2026-09-03,Food Cupboard,372,100.3836,True
+2026-09-03,Fruits,35,104.5287,True
+2026-09-03,Household,19,100.0,True
+2026-09-03,Meats,114,99.3259,True
+2026-09-03,Rice,64,98.7653,True
+2026-09-03,Seafood,24,100.2693,True
+2026-09-03,Snacks & Confectionery,379,101.6789,True
+2026-09-03,Vegetables,91,100.4073,True
+2026-09-04,Baby Products,14,99.5926,False
+2026-09-04,Bakery,24,100.936,True
+2026-09-04,Beverages,135,101.925,True
+2026-09-04,Cooking Essentials,160,101.1967,True
+2026-09-04,Dairy,220,100.4434,True
+2026-09-04,Food Cupboard,372,102.3502,True
+2026-09-04,Fruits,36,107.3752,True
+2026-09-04,Household,19,100.0,True
+2026-09-04,Meats,114,99.308,True
+2026-09-04,Rice,64,99.5017,True
+2026-09-04,Seafood,24,102.1513,True
+2026-09-04,Snacks & Confectionery,378,102.7071,True
+2026-09-04,Vegetables,92,99.8749,True
+2026-09-05,Baby Products,14,99.5926,False
+2026-09-05,Bakery,24,100.936,True
+2026-09-05,Beverages,135,101.925,True
+2026-09-05,Cooking Essentials,160,101.1967,True
+2026-09-05,Dairy,220,100.4434,True
+2026-09-05,Food Cupboard,372,102.3502,True
+2026-09-05,Fruits,36,107.3752,True
+2026-09-05,Household,19,100.0,True
+2026-09-05,Meats,114,99.308,True
+2026-09-05,Rice,64,99.5017,True
+2026-09-05,Seafood,24,102.1513,True
+2026-09-05,Snacks & Confectionery,378,102.7071,True
+2026-09-05,Vegetables,92,99.8749,True
+2026-09-06,Baby Products,14,99.5926,False
+2026-09-06,Bakery,24,100.936,True
+2026-09-06,Beverages,135,101.8729,True
+2026-09-06,Cooking Essentials,161,101.1892,True
+2026-09-06,Dairy,220,100.4868,True
+2026-09-06,Food Cupboard,372,102.2733,True
+2026-09-06,Fruits,36,107.3752,True
+2026-09-06,Household,19,100.0,True
+2026-09-06,Meats,114,99.308,True
+2026-09-06,Rice,64,99.5017,True
+2026-09-06,Seafood,24,102.1513,True
+2026-09-06,Snacks & Confectionery,378,102.7071,True
+2026-09-06,Vegetables,92,99.3084,True
+2026-09-07,Baby Products,14,99.5926,False
+2026-09-07,Bakery,24,100.936,True
+2026-09-07,Beverages,135,101.8729,True
+2026-09-07,Cooking Essentials,161,101.1892,True
+2026-09-07,Dairy,220,100.4868,True
+2026-09-07,Food Cupboard,372,102.2733,True
+2026-09-07,Fruits,36,107.3752,True
+2026-09-07,Household,19,100.0,True
+2026-09-07,Meats,114,99.308,True
+2026-09-07,Rice,64,99.5017,True
+2026-09-07,Seafood,24,102.1513,True
+2026-09-07,Snacks & Confectionery,378,102.7071,True
+2026-09-07,Vegetables,92,99.3084,True
+2026-09-08,Baby Products,14,99.5926,False
+2026-09-08,Bakery,24,100.936,True
+2026-09-08,Beverages,135,101.925,True
+2026-09-08,Cooking Essentials,159,101.2042,True
+2026-09-08,Dairy,220,100.4671,True
+2026-09-08,Food Cupboard,368,102.2345,True
+2026-09-08,Fruits,35,107.8491,True
+2026-09-08,Household,19,100.0,True
+2026-09-08,Meats,114,99.4358,True
+2026-09-08,Rice,63,99.4586,True
+2026-09-08,Seafood,22,102.3491,True
+2026-09-08,Snacks & Confectionery,376,102.7217,True
+2026-09-08,Vegetables,92,99.3331,True
+2026-09-09,Baby Products,14,99.5926,False
+2026-09-09,Beverages,135,102.1487,True
+2026-09-09,Dairy,220,100.392,True
+2026-09-09,Food Cupboard,367,102.2482,True
+2026-09-09,Fruits,35,108.4147,True
+2026-09-09,Household,19,100.0,True
+2026-09-09,Meats,114,99.4358,True
+2026-09-09,Rice,63,99.4586,True
+2026-09-09,Seafood,22,102.3491,True
+2026-09-09,Snacks & Confectionery,376,102.7217,True
+2026-09-09,Vegetables,92,99.1657,True
+2026-09-10,Baby Products,14,99.5926,False
+2026-09-10,Bakery,24,100.936,True
+2026-09-10,Beverages,135,101.5156,True
+2026-09-10,Cooking Essentials,159,101.2305,True
+2026-09-10,Dairy,221,100.6391,True
+2026-09-10,Food Cupboard,367,102.2636,True
+2026-09-10,Fruits,36,108.6591,True
+2026-09-10,Household,19,100.0,True
+2026-09-10,Meats,114,99.4358,True
+2026-09-10,Rice,63,99.5049,True
+2026-09-10,Seafood,22,102.3491,True
+2026-09-10,Snacks & Confectionery,376,102.7217,True
+2026-09-10,Vegetables,92,99.3469,True
+2026-09-11,Baby Products,14,99.5926,False
+2026-09-11,Bakery,24,101.2266,True
+2026-09-11,Beverages,135,101.5093,True
+2026-09-11,Cooking Essentials,159,100.2844,True
+2026-09-11,Dairy,221,100.2659,True
+2026-09-11,Food Cupboard,365,102.4035,True
+2026-09-11,Fruits,36,110.1762,True
+2026-09-11,Household,19,100.0,True
+2026-09-11,Meats,114,99.4358,True
+2026-09-11,Rice,63,99.1531,True
+2026-09-11,Seafood,22,102.3491,True
+2026-09-11,Snacks & Confectionery,376,102.7517,True
+2026-09-11,Vegetables,92,99.8332,True
+2026-09-12,Baby Products,14,99.5926,False
+2026-09-12,Bakery,24,101.2266,True
+2026-09-12,Beverages,134,101.4684,True
+2026-09-12,Cooking Essentials,159,100.2844,True
+2026-09-12,Dairy,221,100.2969,True
+2026-09-12,Food Cupboard,367,102.3438,True
+2026-09-12,Fruits,36,108.855,True
+2026-09-12,Household,19,100.0,True
+2026-09-12,Meats,114,99.4358,True
+2026-09-12,Rice,63,99.1531,True
+2026-09-12,Seafood,22,102.3491,True
+2026-09-12,Snacks & Confectionery,376,102.7517,True
+2026-09-12,Vegetables,93,98.1178,True
+2026-09-13,Baby Products,14,99.5926,False
+2026-09-13,Bakery,24,101.2266,True
+2026-09-13,Beverages,134,101.4684,True
+2026-09-13,Cooking Essentials,159,100.2844,True
+2026-09-13,Dairy,221,100.2969,True
+2026-09-13,Food Cupboard,367,102.3438,True
+2026-09-13,Fruits,36,108.855,True
+2026-09-13,Household,19,100.0,True
+2026-09-13,Meats,114,99.4358,True
+2026-09-13,Rice,63,99.1531,True
+2026-09-13,Seafood,22,102.3491,True
+2026-09-13,Snacks & Confectionery,376,102.7517,True
+2026-09-13,Vegetables,93,98.1178,True
+2026-09-14,Baby Products,14,99.5926,False
+2026-09-14,Bakery,24,101.2266,True
+2026-09-14,Cooking Essentials,159,100.2844,True
+2026-09-14,Dairy,221,100.2072,True
+2026-09-14,Food Cupboard,367,102.3323,True
+2026-09-14,Fruits,36,108.855,True
+2026-09-14,Household,19,100.0,True
+2026-09-14,Meats,114,99.4358,True
+2026-09-14,Rice,63,99.1226,True
+2026-09-14,Seafood,22,102.3491,True
+2026-09-14,Snacks & Confectionery,376,103.0689,True
+2026-09-14,Vegetables,93,98.1178,True
+2026-09-15,Baby Products,14,99.5926,False
+2026-09-15,Bakery,24,101.2266,True
+2026-09-15,Cooking Essentials,159,100.2844,True
+2026-09-15,Dairy,221,100.2072,True
+2026-09-15,Food Cupboard,367,102.3323,True
+2026-09-15,Fruits,36,108.855,True
+2026-09-15,Household,19,100.0,True
+2026-09-15,Meats,114,99.4358,True
+2026-09-15,Rice,63,99.1226,True
+2026-09-15,Seafood,22,102.3491,True
+2026-09-15,Snacks & Confectionery,376,103.0689,True
+2026-09-15,Vegetables,93,98.1178,True
+2026-09-16,Baby Products,14,99.5926,False
+2026-09-16,Bakery,24,101.2266,True
+2026-09-16,Cooking Essentials,159,100.2844,True
+2026-09-16,Dairy,221,100.2072,True
+2026-09-16,Food Cupboard,367,102.3323,True
+2026-09-16,Fruits,36,108.855,True
+2026-09-16,Household,19,100.0,True
+2026-09-16,Meats,114,99.4358,True
+2026-09-16,Rice,63,99.1226,True
+2026-09-16,Seafood,22,102.3491,True
+2026-09-16,Snacks & Confectionery,376,103.0689,True
+2026-09-16,Vegetables,93,98.1178,True
+2026-09-17,Baby Products,14,99.5926,False
+2026-09-17,Bakery,24,101.2266,True
+2026-09-17,Cooking Essentials,159,100.2844,True
+2026-09-17,Dairy,221,100.2072,True
+2026-09-17,Food Cupboard,367,102.3323,True
+2026-09-17,Fruits,36,108.855,True
+2026-09-17,Household,19,100.0,True
+2026-09-17,Meats,114,99.4358,True
+2026-09-17,Rice,63,99.1226,True
+2026-09-17,Seafood,22,102.3491,True
+2026-09-17,Snacks & Confectionery,376,103.0689,True
+2026-09-17,Vegetables,93,98.1178,True
+2026-09-18,Baby Products,14,99.5926,False
+2026-09-18,Bakery,24,101.3801,True
+2026-09-18,Beverages,135,101.9742,True
+2026-09-18,Cooking Essentials,159,100.6335,True
+2026-09-18,Dairy,220,99.8317,True
+2026-09-18,Food Cupboard,368,102.1463,True
+2026-09-18,Household,19,100.0,True
+2026-09-18,Meats,114,99.5278,True
+2026-09-18,Rice,63,98.994,True
+2026-09-18,Seafood,22,100.2938,True
+2026-09-18,Snacks & Confectionery,376,103.0896,True
+2026-09-19,Baby Products,14,99.5926,False
+2026-09-19,Bakery,24,101.3801,True
+2026-09-19,Beverages,135,101.8365,True
+2026-09-19,Cooking Essentials,159,100.6335,True
+2026-09-19,Dairy,220,99.8317,True
+2026-09-19,Food Cupboard,368,102.1652,True
+2026-09-19,Fruits,34,108.1961,True
+2026-09-19,Household,19,100.0,True
+2026-09-19,Meats,114,99.5278,True
+2026-09-19,Rice,63,98.994,True
+2026-09-19,Seafood,22,100.2938,True
+2026-09-19,Snacks & Confectionery,376,103.0952,True
+2026-09-19,Vegetables,92,98.3913,True
+2026-09-20,Baby Products,14,99.5926,False
+2026-09-20,Bakery,24,101.3801,True
+2026-09-20,Beverages,135,101.8365,True
+2026-09-20,Cooking Essentials,159,100.6335,True
+2026-09-20,Dairy,220,99.9027,True
+2026-09-20,Food Cupboard,368,102.1463,True
+2026-09-20,Fruits,35,111.5738,True
+2026-09-20,Household,19,100.0,True
+2026-09-20,Meats,114,99.5278,True
+2026-09-20,Rice,63,98.994,True
+2026-09-20,Seafood,22,100.2938,True
+2026-09-20,Snacks & Confectionery,376,103.0952,True
+2026-09-20,Vegetables,92,98.3636,True
+2026-09-21,Baby Products,14,99.5926,False
+2026-09-21,Bakery,24,101.3801,True
+2026-09-21,Beverages,135,101.8086,True
+2026-09-21,Cooking Essentials,159,100.6335,True
+2026-09-21,Dairy,220,99.9027,True
+2026-09-21,Food Cupboard,367,102.1506,True
+2026-09-21,Fruits,35,111.5738,True
+2026-09-21,Household,19,100.0,True
+2026-09-21,Meats,114,99.6034,True
+2026-09-21,Rice,63,98.8557,True
+2026-09-21,Seafood,22,100.2938,True
+2026-09-21,Snacks & Confectionery,376,103.0952,True
+2026-09-21,Vegetables,92,98.3636,True
+2026-09-22,Baby Products,14,99.5926,False
+2026-09-22,Bakery,24,101.3801,True
+2026-09-22,Beverages,134,101.7535,True
+2026-09-22,Cooking Essentials,159,100.6335,True
+2026-09-22,Dairy,220,99.8217,True
+2026-09-22,Food Cupboard,367,102.1842,True
+2026-09-22,Fruits,34,108.8553,True
+2026-09-22,Household,19,100.0,True
+2026-09-22,Meats,114,99.6034,True
+2026-09-22,Rice,63,98.8557,True
+2026-09-22,Seafood,22,100.2938,True
+2026-09-22,Snacks & Confectionery,376,103.0952,True
+2026-09-22,Vegetables,92,98.5937,True
+2026-09-23,Baby Products,14,99.5926,False
+2026-09-23,Bakery,24,101.3801,True
+2026-09-23,Beverages,134,100.9256,True
+2026-09-23,Cooking Essentials,159,100.6335,True
+2026-09-23,Dairy,221,99.8225,True
+2026-09-23,Food Cupboard,367,102.2614,True
+2026-09-23,Fruits,34,108.8553,True
+2026-09-23,Household,19,100.0,True
+2026-09-23,Meats,114,99.6034,True
+2026-09-23,Rice,63,98.994,True
+2026-09-23,Seafood,22,100.2938,True
+2026-09-23,Snacks & Confectionery,376,103.1178,True
+2026-09-23,Vegetables,92,98.9768,True
+2026-09-24,Baby Products,14,99.5926,False
+2026-09-24,Bakery,24,101.3801,True
+2026-09-24,Beverages,134,100.9256,True
+2026-09-24,Cooking Essentials,159,100.6335,True
+2026-09-24,Dairy,221,99.8225,True
+2026-09-24,Food Cupboard,367,102.2614,True
+2026-09-24,Fruits,34,108.8553,True
+2026-09-24,Household,19,100.0,True
+2026-09-24,Meats,114,99.6034,True
+2026-09-24,Rice,63,98.994,True
+2026-09-24,Seafood,22,100.2938,True
+2026-09-24,Snacks & Confectionery,376,103.1178,True
+2026-09-24,Vegetables,92,98.9768,True
+2026-09-25,Baby Products,14,99.5926,False
+2026-09-25,Bakery,24,101.3801,True
+2026-09-25,Beverages,134,100.9256,True
+2026-09-25,Cooking Essentials,159,100.6335,True
+2026-09-25,Dairy,221,99.8225,True
+2026-09-25,Food Cupboard,367,102.2614,True
+2026-09-25,Fruits,34,108.8553,True
+2026-09-25,Household,19,100.0,True
+2026-09-25,Meats,114,99.6034,True
+2026-09-25,Rice,63,98.994,True
+2026-09-25,Seafood,22,100.2938,True
+2026-09-25,Snacks & Confectionery,376,103.1178,True
+2026-09-25,Vegetables,92,98.9768,True
+2026-09-26,Baby Products,14,99.5926,False
+2026-09-26,Bakery,24,101.3801,True
+2026-09-26,Beverages,134,100.9256,True
+2026-09-26,Cooking Essentials,159,100.6335,True
+2026-09-26,Dairy,221,99.8225,True
+2026-09-26,Food Cupboard,367,102.2614,True
+2026-09-26,Fruits,34,108.8553,True
+2026-09-26,Household,19,100.0,True
+2026-09-26,Meats,114,99.6034,True
+2026-09-26,Rice,63,98.994,True
+2026-09-26,Seafood,22,100.2938,True
+2026-09-26,Snacks & Confectionery,376,103.1178,True
+2026-09-26,Vegetables,92,98.9768,True
+2026-09-27,Baby Products,14,99.5926,False
+2026-09-27,Bakery,24,101.3801,True
+2026-09-27,Beverages,134,100.9256,True
+2026-09-27,Cooking Essentials,159,100.6335,True
+2026-09-27,Dairy,221,99.8225,True
+2026-09-27,Food Cupboard,367,102.2614,True
+2026-09-27,Fruits,34,108.8553,True
+2026-09-27,Household,19,100.0,True
+2026-09-27,Meats,114,99.6034,True
+2026-09-27,Rice,63,98.994,True
+2026-09-27,Seafood,22,100.2938,True
+2026-09-27,Snacks & Confectionery,376,103.1178,True
+2026-09-27,Vegetables,92,98.9768,True
+2026-09-28,Baby Products,14,99.5926,False
+2026-09-28,Bakery,24,103.05,True
+2026-09-28,Beverages,134,101.7802,True
+2026-09-28,Cooking Essentials,159,100.1775,True
+2026-09-28,Dairy,221,100.2013,True
+2026-09-28,Food Cupboard,367,102.0361,True
+2026-09-28,Fruits,34,106.746,True
+2026-09-28,Household,19,100.0,True
+2026-09-28,Meats,114,99.7077,True
+2026-09-28,Rice,63,98.5908,True
+2026-09-28,Seafood,22,100.2938,True
+2026-09-28,Snacks & Confectionery,376,102.93,True
+2026-09-28,Vegetables,92,95.0766,True
+2026-09-29,Baby Products,14,99.5926,False
+2026-09-29,Bakery,24,103.05,True
+2026-09-29,Beverages,134,101.7802,True
+2026-09-29,Cooking Essentials,159,100.1775,True
+2026-09-29,Dairy,221,100.2013,True
+2026-09-29,Food Cupboard,367,102.0361,True
+2026-09-29,Fruits,34,106.746,True
+2026-09-29,Household,19,100.0,True
+2026-09-29,Meats,114,99.7077,True
+2026-09-29,Rice,63,98.5908,True
+2026-09-29,Seafood,22,100.2938,True
+2026-09-29,Snacks & Confectionery,376,102.93,True
+2026-09-29,Vegetables,92,95.0766,True
+2026-09-30,Baby Products,14,99.5926,False
+2026-09-30,Bakery,24,103.05,True
+2026-09-30,Beverages,134,101.7802,True
+2026-09-30,Cooking Essentials,159,100.1775,True
+2026-09-30,Dairy,221,100.2013,True
+2026-09-30,Food Cupboard,367,102.0361,True
+2026-09-30,Fruits,34,106.746,True
+2026-09-30,Household,19,100.0,True
+2026-09-30,Meats,114,99.7077,True
+2026-09-30,Rice,63,98.5908,True
+2026-09-30,Seafood,22,100.2938,True
+2026-09-30,Snacks & Confectionery,376,102.93,True
+2026-09-30,Vegetables,92,95.0766,True
+2026-10-01,Baby Products,14,99.5042,False
+2026-10-01,Bakery,24,103.1334,True
+2026-10-01,Beverages,134,101.1358,True
+2026-10-01,Cooking Essentials,159,101.0406,True
+2026-10-01,Dairy,220,99.4415,True
+2026-10-01,Food Cupboard,367,101.9728,True
+2026-10-01,Fruits,34,102.9381,True
+2026-10-01,Household,19,100.0,True
+2026-10-01,Meats,114,100.4476,True
+2026-10-01,Rice,63,98.2927,True
+2026-10-01,Seafood,22,102.3491,True
+2026-10-01,Snacks & Confectionery,376,102.8833,True
+2026-10-01,Vegetables,92,102.4929,True
+2026-10-02,Baby Products,14,99.5042,False
+2026-10-02,Bakery,24,103.1334,True
+2026-10-02,Beverages,134,101.1358,True
+2026-10-02,Cooking Essentials,159,101.0406,True
+2026-10-02,Dairy,220,99.4415,True
+2026-10-02,Food Cupboard,367,101.9728,True
+2026-10-02,Fruits,34,102.9381,True
+2026-10-02,Household,19,100.0,True
+2026-10-02,Meats,114,100.4476,True
+2026-10-02,Rice,63,98.2927,True
+2026-10-02,Seafood,22,102.3491,True
+2026-10-02,Snacks & Confectionery,376,102.8833,True
+2026-10-02,Vegetables,92,102.4929,True
+2026-10-03,Baby Products,14,99.5042,False
+2026-10-03,Bakery,24,103.1334,True
+2026-10-03,Beverages,134,101.1358,True
+2026-10-03,Cooking Essentials,159,101.0406,True
+2026-10-03,Dairy,220,99.4415,True
+2026-10-03,Food Cupboard,367,101.9728,True
+2026-10-03,Fruits,34,102.9381,True
+2026-10-03,Household,19,100.0,True
+2026-10-03,Meats,114,100.4476,True
+2026-10-03,Rice,63,98.2927,True
+2026-10-03,Seafood,22,102.3491,True
+2026-10-03,Snacks & Confectionery,376,102.8833,True
+2026-10-03,Vegetables,92,102.4929,True
+2026-10-04,Baby Products,14,99.5042,False
+2026-10-04,Bakery,24,103.1334,True
+2026-10-04,Beverages,134,101.1358,True
+2026-10-04,Cooking Essentials,159,101.0568,True
+2026-10-04,Dairy,220,99.4415,True
+2026-10-04,Food Cupboard,367,101.9917,True
+2026-10-04,Fruits,34,102.9381,True
+2026-10-04,Household,19,100.0,True
+2026-10-04,Meats,114,100.4476,True
+2026-10-04,Rice,63,98.2927,True
+2026-10-04,Seafood,22,102.3491,True
+2026-10-04,Snacks & Confectionery,376,102.8833,True
+2026-10-04,Vegetables,92,102.4929,True
+2026-10-05,Baby Products,14,99.5042,False
+2026-10-05,Bakery,24,103.1334,True
+2026-10-05,Beverages,134,101.1358,True
+2026-10-05,Cooking Essentials,159,101.0568,True
+2026-10-05,Dairy,220,99.4876,True
+2026-10-05,Food Cupboard,367,101.9586,True
+2026-10-05,Fruits,35,102.5508,True
+2026-10-05,Household,19,100.0,True
+2026-10-05,Meats,114,100.4476,True
+2026-10-05,Rice,63,98.2927,True
+2026-10-05,Seafood,22,102.3491,True
+2026-10-05,Snacks & Confectionery,376,102.8833,True
+2026-10-05,Vegetables,91,102.5206,True
+2026-10-06,Baby Products,14,99.5042,False
+2026-10-06,Bakery,24,103.1334,True
+2026-10-06,Beverages,134,101.3531,True
+2026-10-06,Cooking Essentials,159,101.0568,True
+2026-10-06,Dairy,221,99.4297,True
+2026-10-06,Food Cupboard,367,101.956,True
+2026-10-06,Fruits,35,102.5334,True
+2026-10-06,Household,19,100.0,True
+2026-10-06,Meats,114,100.4476,True
+2026-10-06,Rice,63,98.2927,True
+2026-10-06,Seafood,22,102.3491,True
+2026-10-06,Snacks & Confectionery,376,102.8833,True
+2026-10-06,Vegetables,91,103.3654,True
+2026-10-07,Baby Products,14,99.5042,False
+2026-10-07,Bakery,24,103.1334,True
+2026-10-07,Beverages,134,101.3531,True
+2026-10-07,Cooking Essentials,159,101.0568,True
+2026-10-07,Dairy,221,99.5784,True
+2026-10-07,Food Cupboard,367,101.956,True
+2026-10-07,Fruits,35,101.9388,True
+2026-10-07,Household,19,100.0,True
+2026-10-07,Meats,114,100.6043,True
+2026-10-07,Rice,63,98.2927,True
+2026-10-07,Seafood,22,102.3491,True
+2026-10-07,Snacks & Confectionery,376,103.2815,True
+2026-10-08,Baby Products,14,99.5042,False
+2026-10-08,Bakery,24,103.1334,True
+2026-10-08,Beverages,133,100.9522,True
+2026-10-08,Cooking Essentials,159,101.0568,True
+2026-10-08,Dairy,221,99.5644,True
+2026-10-08,Food Cupboard,367,101.956,True
+2026-10-08,Fruits,33,102.6459,True
+2026-10-08,Household,19,100.0,True
+2026-10-08,Meats,113,100.6096,True
+2026-10-08,Rice,63,98.2927,True
+2026-10-08,Seafood,22,102.3491,True
+2026-10-08,Snacks & Confectionery,376,103.2815,True
+2026-10-08,Vegetables,91,105.6192,True
+2026-10-09,Baby Products,14,99.5042,False
+2026-10-09,Bakery,24,103.1334,True
+2026-10-09,Beverages,133,100.7188,True
+2026-10-09,Cooking Essentials,159,100.8684,True
+2026-10-09,Dairy,221,99.4479,True
+2026-10-09,Food Cupboard,367,101.7586,True
+2026-10-09,Fruits,34,100.4418,True
+2026-10-09,Household,19,100.0,True
+2026-10-09,Meats,113,100.6096,True
+2026-10-09,Rice,63,98.2927,True
+2026-10-09,Seafood,22,102.3491,True
+2026-10-09,Snacks & Confectionery,376,103.3711,True
+2026-10-09,Vegetables,91,106.0865,True
+2026-10-10,Baby Products,14,99.5042,False
+2026-10-10,Bakery,24,103.1334,True
+2026-10-10,Beverages,133,100.6178,True
+2026-10-10,Cooking Essentials,159,100.9419,True
+2026-10-10,Dairy,221,99.456,True
+2026-10-10,Food Cupboard,367,101.788,True
+2026-10-10,Fruits,34,100.2268,True
+2026-10-10,Household,19,100.0,True
+2026-10-10,Meats,113,100.6096,True
+2026-10-10,Rice,63,98.2927,True
+2026-10-10,Seafood,22,102.3491,True
+2026-10-10,Snacks & Confectionery,376,103.3711,True
+2026-10-10,Vegetables,91,105.2687,True
+2026-10-11,Baby Products,14,99.5042,False
+2026-10-11,Bakery,24,103.1334,True
+2026-10-11,Beverages,133,100.6178,True
+2026-10-11,Cooking Essentials,159,100.9419,True
+2026-10-11,Dairy,221,99.456,True
+2026-10-11,Food Cupboard,367,101.788,True
+2026-10-11,Fruits,34,100.2268,True
+2026-10-11,Household,19,100.0,True
+2026-10-11,Meats,113,100.6096,True
+2026-10-11,Rice,63,98.2927,True
+2026-10-11,Seafood,22,102.3491,True
+2026-10-11,Snacks & Confectionery,376,103.3711,True
+2026-10-11,Vegetables,91,105.2687,True
+2026-10-12,Baby Products,14,99.5042,False
+2026-10-12,Bakery,24,103.1334,True
+2026-10-12,Beverages,133,100.4218,True
+2026-10-12,Cooking Essentials,158,100.8523,True
+2026-10-12,Dairy,219,99.4784,True
+2026-10-12,Food Cupboard,366,101.8036,True
+2026-10-12,Fruits,34,100.5263,True
+2026-10-12,Household,19,100.0,True
+2026-10-12,Meats,113,100.6096,True
+2026-10-12,Rice,63,98.2927,True
+2026-10-12,Seafood,22,102.3491,True
+2026-10-12,Snacks & Confectionery,376,103.3711,True
+2026-10-12,Vegetables,90,105.5816,True
+2026-10-13,Baby Products,14,99.5042,False
+2026-10-13,Bakery,24,103.1334,True
+2026-10-13,Beverages,133,100.4218,True
+2026-10-13,Cooking Essentials,158,100.8523,True
+2026-10-13,Dairy,219,99.4784,True
+2026-10-13,Food Cupboard,366,101.8036,True
+2026-10-13,Fruits,34,100.5263,True
+2026-10-13,Household,19,100.0,True
+2026-10-13,Meats,113,100.6096,True
+2026-10-13,Rice,63,98.2927,True
+2026-10-13,Seafood,22,102.3491,True
+2026-10-13,Snacks & Confectionery,376,103.3711,True
+2026-10-13,Vegetables,90,105.5816,True
+2026-10-14,Baby Products,14,99.5042,False
+2026-10-14,Bakery,24,103.1334,True
+2026-10-14,Beverages,133,100.4218,True
+2026-10-14,Cooking Essentials,158,100.8523,True
+2026-10-14,Dairy,219,99.4784,True
+2026-10-14,Food Cupboard,366,101.8036,True
+2026-10-14,Fruits,34,100.5263,True
+2026-10-14,Household,19,100.0,True
+2026-10-14,Meats,113,100.6096,True
+2026-10-14,Rice,63,98.2927,True
+2026-10-14,Seafood,22,102.3491,True
+2026-10-14,Snacks & Confectionery,376,103.3711,True
+2026-10-14,Vegetables,90,105.5816,True
+2026-10-15,Baby Products,14,99.5042,False
+2026-10-15,Bakery,24,102.5385,True
+2026-10-15,Beverages,133,99.9087,True
+2026-10-15,Cooking Essentials,158,99.5399,True
+2026-10-15,Dairy,220,98.7181,True
+2026-10-15,Food Cupboard,365,101.6853,True
+2026-10-15,Fruits,34,99.1008,True
+2026-10-15,Household,19,100.0,True
+2026-10-15,Meats,113,100.7035,True
+2026-10-15,Rice,63,98.2504,True
+2026-10-15,Seafood,22,102.3491,True
+2026-10-15,Snacks & Confectionery,374,103.0443,True
+2026-10-15,Vegetables,90,107.7794,True
+2026-10-16,Baby Products,14,99.5042,False
+2026-10-16,Bakery,24,102.5385,True
+2026-10-16,Beverages,133,99.9087,True
+2026-10-16,Cooking Essentials,158,99.5399,True
+2026-10-16,Dairy,220,98.7181,True
+2026-10-16,Food Cupboard,365,101.6853,True
+2026-10-16,Fruits,34,99.1008,True
+2026-10-16,Household,19,100.0,True
+2026-10-16,Meats,113,100.7035,True
+2026-10-16,Rice,63,98.2504,True
+2026-10-16,Seafood,22,102.3491,True
+2026-10-16,Snacks & Confectionery,374,103.0443,True
+2026-10-16,Vegetables,90,107.7794,True
+2026-10-17,Baby Products,14,99.5042,False
+2026-10-17,Bakery,24,102.5385,True
+2026-10-17,Beverages,133,99.9087,True
+2026-10-17,Cooking Essentials,158,99.5381,True
+2026-10-17,Dairy,221,98.8396,True
+2026-10-17,Food Cupboard,365,101.6853,True
+2026-10-17,Fruits,34,97.8093,True
+2026-10-17,Household,19,100.0,True
+2026-10-17,Meats,113,100.7035,True
+2026-10-17,Rice,63,98.2504,True
+2026-10-17,Seafood,22,102.3491,True
+2026-10-17,Snacks & Confectionery,374,103.0443,True
+2026-10-17,Vegetables,90,107.1199,True
+2026-10-18,Baby Products,14,99.5042,False
+2026-10-18,Bakery,24,102.5385,True
+2026-10-18,Beverages,133,99.9087,True
+2026-10-18,Cooking Essentials,158,99.5381,True
+2026-10-18,Dairy,221,98.8396,True
+2026-10-18,Food Cupboard,365,101.6853,True
+2026-10-18,Fruits,34,97.8093,True
+2026-10-18,Household,19,100.0,True
+2026-10-18,Meats,113,100.7035,True
+2026-10-18,Rice,63,98.2504,True
+2026-10-18,Seafood,22,102.3491,True
+2026-10-18,Snacks & Confectionery,374,103.0443,True
+2026-10-18,Vegetables,90,107.1199,True
+2026-10-19,Baby Products,14,99.5042,False
+2026-10-19,Bakery,24,102.5385,True
+2026-10-19,Beverages,133,100.0191,True
+2026-10-19,Cooking Essentials,158,99.5381,True
+2026-10-19,Dairy,220,98.8975,True
+2026-10-19,Food Cupboard,365,101.6922,True
+2026-10-19,Fruits,34,97.8992,True
+2026-10-19,Household,19,100.0,True
+2026-10-19,Meats,113,100.8448,True
+2026-10-19,Rice,63,98.2137,True
+2026-10-19,Seafood,22,102.3491,True
+2026-10-19,Snacks & Confectionery,374,103.0443,True
+2026-10-19,Vegetables,90,107.0303,True
+2026-10-20,Baby Products,14,99.5042,False
+2026-10-20,Bakery,24,102.5385,True
+2026-10-20,Beverages,133,100.0191,True
+2026-10-20,Cooking Essentials,158,99.5381,True
+2026-10-20,Dairy,220,98.8975,True
+2026-10-20,Food Cupboard,365,101.6922,True
+2026-10-20,Fruits,34,97.8992,True
+2026-10-20,Household,19,100.0,True
+2026-10-20,Meats,113,100.8448,True
+2026-10-20,Rice,63,98.2137,True
+2026-10-20,Seafood,22,102.3491,True
+2026-10-20,Snacks & Confectionery,374,103.0443,True
+2026-10-20,Vegetables,90,107.0303,True
+2026-10-21,Baby Products,14,99.5042,False
+2026-10-21,Bakery,24,102.5385,True
+2026-10-21,Beverages,133,99.6606,True
+2026-10-21,Cooking Essentials,158,99.5381,True
+2026-10-21,Dairy,220,98.3312,True
+2026-10-21,Food Cupboard,365,101.3774,True
+2026-10-21,Fruits,33,98.8677,True
+2026-10-21,Household,19,100.0,True
+2026-10-21,Meats,113,100.8448,True
+2026-10-21,Rice,63,98.2504,True
+2026-10-21,Seafood,22,102.3491,True
+2026-10-21,Snacks & Confectionery,374,102.7621,True
+2026-10-22,Baby Products,14,99.5042,False
+2026-10-22,Bakery,24,102.5385,True
+2026-10-22,Beverages,133,99.595,True
+2026-10-22,Cooking Essentials,158,99.5381,True
+2026-10-22,Dairy,220,98.3214,True
+2026-10-22,Food Cupboard,364,101.4846,True
+2026-10-22,Fruits,33,98.4001,True
+2026-10-22,Household,19,100.0,True
+2026-10-22,Meats,113,100.8448,True
+2026-10-22,Rice,63,98.2137,True
+2026-10-22,Seafood,22,102.3491,True
+2026-10-22,Snacks & Confectionery,374,102.7621,True
+2026-10-22,Vegetables,90,106.8179,True
+2026-10-23,Baby Products,14,99.5042,False
+2026-10-23,Bakery,24,102.145,True
+2026-10-23,Cooking Essentials,158,99.7109,True
+2026-10-23,Fruits,32,98.3505,True
+2026-10-23,Household,19,100.0,True
+2026-10-23,Meats,113,100.8448,True
+2026-10-23,Rice,63,98.2137,True
+2026-10-23,Seafood,22,102.3491,True
+2026-10-23,Vegetables,90,106.8179,True
+2026-10-24,Baby Products,14,99.5042,False
+2026-10-24,Bakery,24,102.145,True
+2026-10-24,Beverages,133,99.5623,True
+2026-10-24,Cooking Essentials,158,99.7109,True
+2026-10-24,Dairy,220,98.885,True
+2026-10-24,Food Cupboard,365,101.4172,True
+2026-10-24,Fruits,32,97.9565,True
+2026-10-24,Household,19,100.0,True
+2026-10-24,Meats,113,100.8448,True
+2026-10-24,Rice,63,98.2137,True
+2026-10-24,Seafood,22,102.3491,True
+2026-10-24,Snacks & Confectionery,374,102.6229,True
+2026-10-24,Vegetables,90,106.6426,True
+2026-10-25,Baby Products,14,99.5042,False
+2026-10-25,Bakery,24,101.111,True
+2026-10-25,Beverages,133,99.19,True
+2026-10-25,Cooking Essentials,158,99.5878,True
+2026-10-25,Dairy,220,98.5377,True
+2026-10-25,Food Cupboard,365,101.1506,True
+2026-10-25,Fruits,32,97.9565,True
+2026-10-25,Household,19,100.0,True
+2026-10-25,Meats,113,100.8448,True
+2026-10-25,Snacks & Confectionery,374,102.1815,True
+2026-10-26,Baby Products,14,99.5042,False
+2026-10-26,Bakery,24,102.145,True
+2026-10-26,Beverages,132,100.0614,True
+2026-10-26,Cooking Essentials,158,100.2479,True
+2026-10-26,Dairy,220,99.1659,True
+2026-10-26,Food Cupboard,361,101.6067,True
+2026-10-26,Fruits,32,97.9565,True
+2026-10-26,Household,19,100.0,True
+2026-10-26,Meats,113,100.8448,True
+2026-10-26,Rice,63,98.2323,True
+2026-10-26,Seafood,22,102.3491,True
+2026-10-26,Snacks & Confectionery,374,102.6229,True
+2026-10-27,Baby Products,14,99.5042,False
+2026-10-27,Bakery,24,102.145,True
+2026-10-27,Beverages,132,100.0614,True
+2026-10-27,Cooking Essentials,159,100.2463,True
+2026-10-27,Dairy,220,99.1578,True
+2026-10-27,Food Cupboard,361,101.6067,True
+2026-10-27,Fruits,32,96.6744,True
+2026-10-27,Household,19,100.0,True
+2026-10-27,Meats,113,100.8448,True
+2026-10-27,Rice,63,98.2323,True
+2026-10-27,Seafood,22,102.3491,True
+2026-10-27,Snacks & Confectionery,374,102.6229,True
+2026-10-27,Vegetables,90,106.0388,True
+2026-10-28,Baby Products,14,99.5042,False
+2026-10-28,Bakery,24,102.145,True
+2026-10-28,Beverages,132,100.0614,True
+2026-10-28,Cooking Essentials,159,100.2463,True
+2026-10-28,Dairy,220,98.9871,True
+2026-10-28,Food Cupboard,361,101.5682,True
+2026-10-28,Fruits,32,96.6744,True
+2026-10-28,Household,19,100.0,True
+2026-10-28,Meats,113,100.8448,True
+2026-10-28,Rice,63,98.2323,True
+2026-10-28,Seafood,22,102.3491,True
+2026-10-28,Snacks & Confectionery,374,102.6822,True
+2026-10-29,Baby Products,14,99.5042,False
+2026-10-29,Bakery,24,102.145,True
+2026-10-29,Beverages,132,100.1626,True
+2026-10-29,Cooking Essentials,159,100.2463,True
+2026-10-29,Dairy,220,98.2807,True
+2026-10-29,Food Cupboard,361,101.5037,True
+2026-10-29,Fruits,32,97.4467,True
+2026-10-29,Household,19,100.0,True
+2026-10-29,Meats,113,100.9394,True
+2026-10-29,Rice,63,98.2323,True
+2026-10-29,Seafood,22,102.3491,True
+2026-10-29,Snacks & Confectionery,374,102.6822,True
+2026-10-29,Vegetables,89,110.5591,True
+2026-10-30,Baby Products,14,99.5042,False
+2026-10-30,Bakery,24,102.3437,True
+2026-10-30,Beverages,132,100.4132,True
+2026-10-30,Cooking Essentials,159,100.3007,True
+2026-10-30,Dairy,220,98.3279,True
+2026-10-30,Food Cupboard,361,101.802,True
+2026-10-30,Fruits,32,97.5954,True
+2026-10-30,Household,19,100.0,True
+2026-10-30,Meats,113,100.9394,True
+2026-10-30,Rice,63,98.2323,True
+2026-10-30,Seafood,22,102.3491,True
+2026-10-30,Snacks & Confectionery,374,103.0479,True
+2026-10-30,Vegetables,89,114.0829,True
+2026-10-31,Baby Products,14,99.5042,False
+2026-10-31,Bakery,24,102.3437,True
+2026-10-31,Beverages,132,100.3117,True
+2026-10-31,Cooking Essentials,159,100.3007,True
+2026-10-31,Dairy,220,98.3279,True
+2026-10-31,Food Cupboard,360,101.6827,True
+2026-10-31,Fruits,32,95.7765,True
+2026-10-31,Household,19,100.0,True
+2026-10-31,Meats,113,100.9394,True
+2026-10-31,Rice,63,98.2323,True
+2026-10-31,Seafood,22,102.3491,True
+2026-10-31,Snacks & Confectionery,374,103.0479,True
+2026-10-31,Vegetables,89,115.1489,True
+2026-11-01,Baby Products,14,102.2834,False
+2026-11-01,Bakery,24,102.3437,True
+2026-11-01,Beverages,133,101.6241,True
+2026-11-01,Cooking Essentials,159,101.464,True
+2026-11-01,Dairy,220,99.8244,True
+2026-11-01,Food Cupboard,361,101.8218,True
+2026-11-01,Fruits,32,95.7765,True
+2026-11-01,Household,19,100.0,True
+2026-11-01,Meats,113,100.8454,True
+2026-11-01,Rice,63,98.6655,True
+2026-11-01,Seafood,22,102.3491,True
+2026-11-01,Snacks & Confectionery,374,103.546,True
+2026-11-02,Baby Products,14,102.2834,False
+2026-11-02,Bakery,24,102.5823,True
+2026-11-02,Beverages,132,102.1057,True
+2026-11-02,Cooking Essentials,159,101.464,True
+2026-11-02,Dairy,220,99.9045,True
+2026-11-02,Food Cupboard,361,101.8739,True
+2026-11-02,Fruits,32,95.7765,True
+2026-11-02,Household,19,100.0,True
+2026-11-02,Meats,113,100.8954,True
+2026-11-02,Rice,63,98.5999,True
+2026-11-02,Seafood,22,102.3491,True
+2026-11-02,Snacks & Confectionery,374,103.546,True
+2026-11-02,Vegetables,89,114.9774,True
+2026-11-03,Baby Products,14,102.2834,False
+2026-11-03,Bakery,24,102.5823,True
+2026-11-03,Beverages,132,102.3393,True
+2026-11-03,Cooking Essentials,159,101.464,True
+2026-11-03,Dairy,220,100.0455,True
+2026-11-03,Food Cupboard,359,101.858,True
+2026-11-03,Fruits,32,96.0677,True
+2026-11-03,Household,19,100.0,True
+2026-11-03,Meats,113,100.8954,True
+2026-11-03,Rice,62,98.6441,True
+2026-11-03,Seafood,22,102.3491,True
+2026-11-03,Snacks & Confectionery,370,103.5584,True
+2026-11-03,Vegetables,89,117.0052,True
+2026-11-04,Baby Products,14,102.2834,False
+2026-11-04,Bakery,24,102.5823,True
+2026-11-04,Beverages,132,102.3393,True
+2026-11-04,Cooking Essentials,158,101.4734,True
+2026-11-04,Dairy,220,100.0455,True
+2026-11-04,Food Cupboard,359,101.8753,True
+2026-11-04,Fruits,32,94.3302,True
+2026-11-04,Household,19,100.0,True
+2026-11-04,Meats,113,100.8954,True
+2026-11-04,Rice,62,98.6441,True
+2026-11-04,Seafood,22,102.3491,True
+2026-11-04,Snacks & Confectionery,370,103.5584,True
+2026-11-04,Vegetables,89,122.6628,True
+2026-11-05,Baby Products,14,102.2834,False
+2026-11-05,Bakery,24,102.5823,True
+2026-11-05,Beverages,132,102.3393,True
+2026-11-05,Cooking Essentials,158,101.4734,True
+2026-11-05,Dairy,220,99.8873,True
+2026-11-05,Food Cupboard,359,101.8753,True
+2026-11-05,Fruits,32,95.3872,True
+2026-11-05,Household,19,100.0,True
+2026-11-05,Meats,113,100.8954,True
+2026-11-05,Rice,62,98.6441,True
+2026-11-05,Seafood,22,102.3491,True
+2026-11-05,Snacks & Confectionery,370,103.5584,True
+2026-11-05,Vegetables,89,123.7382,True
+2026-11-06,Baby Products,14,102.2834,False
+2026-11-06,Bakery,24,102.8228,True
+2026-11-06,Beverages,132,103.0206,True
+2026-11-06,Cooking Essentials,158,101.7501,True
+2026-11-06,Dairy,219,99.7516,True
+2026-11-06,Food Cupboard,358,101.8196,True
+2026-11-06,Fruits,32,95.1386,True
+2026-11-06,Household,19,100.0,True
+2026-11-06,Meats,113,100.9541,True
+2026-11-06,Rice,62,98.6441,True
+2026-11-06,Seafood,22,102.3491,True
+2026-11-06,Snacks & Confectionery,370,103.537,True
+2026-11-06,Vegetables,89,124.4409,True
+2026-11-07,Baby Products,14,102.2834,False
+2026-11-07,Bakery,24,102.8228,True
+2026-11-07,Beverages,132,102.5931,True
+2026-11-07,Cooking Essentials,158,101.7501,True
+2026-11-07,Dairy,218,99.7986,True
+2026-11-07,Food Cupboard,358,101.8137,True
+2026-11-07,Fruits,32,95.8334,True
+2026-11-07,Household,19,100.0,True
+2026-11-07,Meats,113,100.9541,True
+2026-11-07,Rice,62,98.5774,True
+2026-11-07,Seafood,22,102.3491,True
+2026-11-07,Snacks & Confectionery,370,103.537,True
+2026-11-07,Vegetables,89,125.4571,True
+2026-11-08,Baby Products,14,102.2834,False
+2026-11-08,Bakery,24,102.8228,True
+2026-11-08,Beverages,132,102.4515,True
+2026-11-08,Cooking Essentials,158,101.9305,True
+2026-11-08,Dairy,219,100.035,True
+2026-11-08,Food Cupboard,359,101.8728,True
+2026-11-08,Fruits,30,96.5091,True
+2026-11-08,Household,19,100.0,True
+2026-11-08,Meats,113,100.9541,True
+2026-11-08,Rice,62,98.5774,True
+2026-11-08,Seafood,22,102.3491,True
+2026-11-08,Snacks & Confectionery,370,103.537,True
+2026-11-08,Vegetables,89,125.2379,True
+2026-11-09,Baby Products,14,102.2834,False
+2026-11-09,Bakery,24,103.1188,True
+2026-11-09,Beverages,133,102.4328,True
+2026-11-09,Cooking Essentials,157,101.7614,True
+2026-11-09,Dairy,219,99.8809,True
+2026-11-09,Food Cupboard,359,101.8397,True
+2026-11-09,Fruits,31,100.1871,True
+2026-11-09,Household,19,100.0,True
+2026-11-09,Meats,113,100.9541,True
+2026-11-09,Rice,62,98.5774,True
+2026-11-09,Seafood,22,102.3491,True
+2026-11-09,Snacks & Confectionery,370,103.537,True
+2026-11-09,Vegetables,90,124.6139,True
+2026-11-10,Bakery,24,103.1188,True
+2026-11-10,Beverages,133,102.4328,True
+2026-11-10,Cooking Essentials,157,101.7614,True
+2026-11-10,Dairy,219,99.8809,True
+2026-11-10,Food Cupboard,359,101.8397,True
+2026-11-10,Fruits,31,99.1036,True
+2026-11-10,Household,19,100.0,True
+2026-11-10,Meats,113,100.9541,True
+2026-11-10,Rice,62,98.5774,True
+2026-11-10,Seafood,22,102.3491,True
+2026-11-10,Snacks & Confectionery,370,103.537,True
+2026-11-11,Bakery,24,103.3909,True
+2026-11-11,Beverages,133,102.6611,True
+2026-11-11,Cooking Essentials,157,101.7614,True
+2026-11-11,Dairy,219,100.0045,True
+2026-11-11,Food Cupboard,359,101.9466,True
+2026-11-11,Fruits,31,99.9986,True
+2026-11-11,Household,19,100.0,True
+2026-11-11,Meats,113,101.0392,True
+2026-11-11,Rice,62,98.6441,True
+2026-11-11,Seafood,22,102.3491,True
+2026-11-11,Snacks & Confectionery,370,103.537,True
+2026-11-11,Vegetables,90,126.1005,True
+2026-11-12,Bakery,24,103.3909,True
+2026-11-12,Beverages,133,102.2955,True
+2026-11-12,Cooking Essentials,157,101.9193,True
+2026-11-12,Dairy,218,100.0529,True
+2026-11-12,Food Cupboard,359,101.9466,True
+2026-11-12,Fruits,31,98.4901,True
+2026-11-12,Household,19,100.0,True
+2026-11-12,Meats,113,101.5677,True
+2026-11-12,Rice,62,98.6441,True
+2026-11-12,Seafood,22,102.3491,True
+2026-11-12,Snacks & Confectionery,370,103.5731,True
+2026-11-12,Vegetables,90,124.9712,True
+2026-11-13,Bakery,23,103.4189,True
+2026-11-13,Beverages,131,101.5809,True
+2026-11-13,Cooking Essentials,157,101.7784,True
+2026-11-13,Dairy,219,99.7316,True
+2026-11-13,Food Cupboard,359,102.0987,True
+2026-11-13,Fruits,30,99.0283,True
+2026-11-13,Household,19,100.0,True
+2026-11-13,Meats,112,101.4584,True
+2026-11-13,Rice,62,99.0256,True
+2026-11-13,Seafood,22,102.353,True
+2026-11-13,Snacks & Confectionery,370,103.659,True
+2026-11-13,Vegetables,88,131.2366,True
+2026-11-14,Bakery,23,103.9559,True
+2026-11-14,Beverages,131,101.6414,True
+2026-11-14,Cooking Essentials,157,101.8967,True
+2026-11-14,Dairy,219,99.8741,True
+2026-11-14,Food Cupboard,359,102.3185,True
+2026-11-14,Fruits,30,98.7574,True
+2026-11-14,Household,19,100.0,True
+2026-11-14,Meats,112,101.5818,True
+2026-11-14,Rice,62,98.587,True
+2026-11-14,Seafood,22,102.353,True
+2026-11-14,Snacks & Confectionery,370,103.659,True
+2026-11-14,Vegetables,88,139.3901,True
+2026-11-15,Bakery,23,103.9559,True
+2026-11-15,Beverages,131,101.415,True
+2026-11-15,Cooking Essentials,157,101.8967,True
+2026-11-15,Dairy,219,99.8741,True
+2026-11-15,Food Cupboard,359,102.2991,True
+2026-11-15,Fruits,31,101.9506,True
+2026-11-15,Household,19,100.0,True
+2026-11-15,Meats,112,101.5818,True
+2026-11-15,Rice,62,98.587,True
+2026-11-15,Seafood,22,102.353,True
+2026-11-15,Snacks & Confectionery,370,103.7216,True
+2026-11-15,Vegetables,88,139.3125,True
+2026-11-16,Bakery,23,102.7521,True
+2026-11-16,Beverages,131,101.4263,True
+2026-11-16,Cooking Essentials,156,102.065,True
+2026-11-16,Dairy,219,99.6851,True
+2026-11-16,Food Cupboard,358,102.1794,True
+2026-11-16,Fruits,31,103.1455,True
+2026-11-16,Household,19,100.0,True
+2026-11-16,Meats,112,101.4863,True
+2026-11-16,Rice,62,98.587,True
+2026-11-16,Seafood,22,102.353,True
+2026-11-16,Snacks & Confectionery,370,103.5875,True
+2026-11-16,Vegetables,88,140.4526,True
+2026-11-17,Bakery,23,102.7521,True
+2026-11-17,Beverages,132,101.4154,True
+2026-11-17,Cooking Essentials,157,102.0727,True
+2026-11-17,Dairy,219,99.6951,True
+2026-11-17,Food Cupboard,359,102.3089,True
+2026-11-17,Fruits,31,102.1714,True
+2026-11-17,Household,19,100.0,True
+2026-11-17,Meats,112,101.5126,True
+2026-11-17,Rice,62,98.6537,True
+2026-11-17,Seafood,22,102.353,True
+2026-11-17,Snacks & Confectionery,370,103.5875,True
+2026-11-17,Vegetables,88,138.7838,True
+2026-11-18,Bakery,23,102.7521,True
+2026-11-18,Beverages,132,101.3555,True
+2026-11-18,Cooking Essentials,157,102.0727,True
+2026-11-18,Dairy,219,99.7245,True
+2026-11-18,Food Cupboard,358,102.2975,True
+2026-11-18,Fruits,31,100.953,True
+2026-11-18,Household,19,100.0,True
+2026-11-18,Meats,112,101.5126,True
+2026-11-18,Rice,62,98.6537,True
+2026-11-18,Seafood,22,102.353,True
+2026-11-18,Snacks & Confectionery,370,103.5875,True
+2026-11-18,Vegetables,88,137.2018,True
+2026-11-19,Bakery,23,102.7521,True
+2026-11-19,Beverages,132,101.3555,True
+2026-11-19,Cooking Essentials,157,102.0727,True
+2026-11-19,Dairy,219,99.7582,True
+2026-11-19,Food Cupboard,359,102.2952,True
+2026-11-19,Fruits,31,103.0546,True
+2026-11-19,Household,19,100.0,True
+2026-11-19,Meats,112,101.5126,True
+2026-11-19,Rice,62,98.6537,True
+2026-11-19,Seafood,22,102.353,True
+2026-11-19,Snacks & Confectionery,370,103.5875,True
+2026-11-19,Vegetables,87,140.6671,True
+2026-11-20,Bakery,23,104.0552,True
+2026-11-20,Beverages,131,102.0756,True
+2026-11-20,Cooking Essentials,157,101.7291,True
+2026-11-20,Dairy,219,100.0012,True
+2026-11-20,Food Cupboard,359,102.2832,True
+2026-11-20,Fruits,30,99.502,True
+2026-11-20,Household,19,100.0,True
+2026-11-20,Meats,112,101.5126,True
+2026-11-20,Rice,62,98.6537,True
+2026-11-20,Seafood,22,102.353,True
+2026-11-20,Snacks & Confectionery,370,103.4745,True
+2026-11-20,Vegetables,87,140.7495,True
+2026-11-21,Bakery,23,104.0552,True
+2026-11-21,Beverages,131,102.0756,True
+2026-11-21,Cooking Essentials,157,101.7291,True
+2026-11-21,Dairy,219,100.0012,True
+2026-11-21,Food Cupboard,359,102.2832,True
+2026-11-21,Fruits,30,99.502,True
+2026-11-21,Household,19,100.0,True
+2026-11-21,Meats,112,101.5126,True
+2026-11-21,Rice,62,98.6537,True
+2026-11-21,Seafood,22,102.353,True
+2026-11-21,Snacks & Confectionery,370,103.4745,True
+2026-11-21,Vegetables,87,140.7495,True
+2026-11-22,Bakery,23,104.0552,True
+2026-11-22,Beverages,131,102.2178,True
+2026-11-22,Cooking Essentials,157,101.7291,True
+2026-11-22,Dairy,219,100.0303,True
+2026-11-22,Food Cupboard,359,102.2786,True
+2026-11-22,Fruits,30,99.4771,True
+2026-11-22,Household,19,100.0,True
+2026-11-22,Meats,112,101.5126,True
+2026-11-22,Rice,62,98.5905,True
+2026-11-22,Seafood,22,102.353,True
+2026-11-22,Snacks & Confectionery,370,103.4745,True
+2026-11-22,Vegetables,87,140.2753,True
+2026-11-23,Bakery,23,104.0552,True
+2026-11-23,Beverages,131,102.2178,True
+2026-11-23,Cooking Essentials,157,101.7291,True
+2026-11-23,Dairy,219,100.0303,True
+2026-11-23,Food Cupboard,359,102.2786,True
+2026-11-23,Fruits,30,99.4771,True
+2026-11-23,Household,19,100.0,True
+2026-11-23,Meats,112,101.5126,True
+2026-11-23,Rice,62,98.5905,True
+2026-11-23,Seafood,22,102.353,True
+2026-11-23,Snacks & Confectionery,370,103.4745,True
+2026-11-23,Vegetables,87,140.2753,True
+2026-11-24,Bakery,23,104.0552,True
+2026-11-24,Beverages,131,102.3921,True
+2026-11-24,Cooking Essentials,157,102.0975,True
+2026-11-24,Dairy,219,100.3118,True
+2026-11-24,Food Cupboard,359,102.2832,True
+2026-11-24,Fruits,30,100.0441,True
+2026-11-24,Household,19,100.0,True
+2026-11-24,Meats,112,101.5126,True
+2026-11-24,Rice,62,98.6375,True
+2026-11-24,Seafood,22,102.353,True
+2026-11-24,Snacks & Confectionery,370,103.4745,True
+2026-11-24,Vegetables,87,139.809,True
+2026-11-25,Bakery,23,104.0552,True
+2026-11-25,Beverages,131,102.3921,True
+2026-11-25,Cooking Essentials,157,102.0975,True
+2026-11-25,Dairy,219,100.3118,True
+2026-11-25,Food Cupboard,359,102.2832,True
+2026-11-25,Fruits,30,100.0441,True
+2026-11-25,Household,19,100.0,True
+2026-11-25,Meats,112,101.5126,True
+2026-11-25,Rice,62,98.6375,True
+2026-11-25,Seafood,22,102.353,True
+2026-11-25,Snacks & Confectionery,370,103.4745,True
+2026-11-25,Vegetables,87,139.809,True
+2026-11-26,Bakery,23,104.0552,True
+2026-11-26,Beverages,131,101.9716,True
+2026-11-26,Cooking Essentials,157,101.6715,True
+2026-11-26,Dairy,218,99.9644,True
+2026-11-26,Food Cupboard,356,102.2235,True
+2026-11-26,Fruits,30,100.6833,True
+2026-11-26,Household,19,100.0,True
+2026-11-26,Meats,112,101.5318,True
+2026-11-26,Rice,62,98.6222,True
+2026-11-26,Seafood,22,102.353,True
+2026-11-26,Snacks & Confectionery,370,103.4745,True
+2026-11-26,Vegetables,87,138.3686,True
+2026-11-27,Bakery,23,103.0001,True
+2026-11-27,Beverages,131,102.0656,True
+2026-11-27,Cooking Essentials,157,101.4801,True
+2026-11-27,Dairy,219,99.8566,True
+2026-11-27,Food Cupboard,353,102.1924,True
+2026-11-27,Fruits,30,103.3558,True
+2026-11-27,Household,19,100.0,True
+2026-11-27,Meats,112,101.5318,True
+2026-11-27,Rice,62,98.5752,True
+2026-11-27,Seafood,22,102.353,True
+2026-11-27,Snacks & Confectionery,370,103.4477,True
+2026-11-27,Vegetables,87,132.1306,True
+2026-11-28,Bakery,23,103.0001,True
+2026-11-28,Beverages,131,102.0656,True
+2026-11-28,Cooking Essentials,157,101.4801,True
+2026-11-28,Dairy,219,99.8566,True
+2026-11-28,Food Cupboard,353,102.1924,True
+2026-11-28,Fruits,30,103.3558,True
+2026-11-28,Household,19,100.0,True
+2026-11-28,Meats,112,101.5318,True
+2026-11-28,Rice,62,98.5752,True
+2026-11-28,Seafood,22,102.353,True
+2026-11-28,Snacks & Confectionery,370,103.4477,True
+2026-11-28,Vegetables,87,132.1306,True
+2026-11-29,Bakery,23,103.0001,True
+2026-11-29,Beverages,131,101.9236,True
+2026-11-29,Cooking Essentials,157,101.4801,True
+2026-11-29,Dairy,219,99.8778,True
+2026-11-29,Food Cupboard,355,102.2307,True
+2026-11-29,Fruits,30,102.6859,True
+2026-11-29,Household,19,100.0,True
+2026-11-29,Meats,112,101.5318,True
+2026-11-29,Rice,62,98.5752,True
+2026-11-29,Seafood,22,102.353,True
+2026-11-29,Snacks & Confectionery,370,103.4477,True
+2026-11-30,Bakery,23,103.0001,True
+2026-11-30,Beverages,131,101.9236,True
+2026-11-30,Cooking Essentials,157,101.4801,True
+2026-11-30,Dairy,219,99.8778,True
+2026-11-30,Food Cupboard,355,102.1809,True
+2026-11-30,Fruits,30,104.4958,True
+2026-11-30,Household,19,100.0,True
+2026-11-30,Meats,112,101.5318,True
+2026-11-30,Rice,62,98.5752,True
+2026-11-30,Seafood,22,102.353,True
+2026-11-30,Snacks & Confectionery,370,103.4477,True
+2026-11-30,Vegetables,87,129.2896,True
+2026-12-01,Bakery,23,103.0001,True
+2026-12-01,Beverages,131,101.9236,True
+2026-12-01,Cooking Essentials,157,101.4801,True
+2026-12-01,Dairy,219,99.8778,True
+2026-12-01,Food Cupboard,355,102.1809,True
+2026-12-01,Fruits,30,104.4958,True
+2026-12-01,Household,19,100.0,True
+2026-12-01,Meats,112,101.5318,True
+2026-12-01,Rice,62,98.5752,True
+2026-12-01,Seafood,22,102.353,True
+2026-12-01,Snacks & Confectionery,370,103.4477,True
+2026-12-01,Vegetables,87,129.2896,True
+2026-12-02,Bakery,23,103.0001,True
+2026-12-02,Beverages,131,101.9236,True
+2026-12-02,Cooking Essentials,157,101.4801,True
+2026-12-02,Dairy,219,99.8778,True
+2026-12-02,Food Cupboard,355,102.1809,True
+2026-12-02,Fruits,30,104.4958,True
+2026-12-02,Household,19,100.0,True
+2026-12-02,Meats,112,101.5318,True
+2026-12-02,Rice,62,98.5752,True
+2026-12-02,Seafood,22,102.353,True
+2026-12-02,Snacks & Confectionery,370,103.4477,True
+2026-12-02,Vegetables,87,129.2896,True
+2026-12-03,Bakery,23,103.0001,True
+2026-12-03,Beverages,131,101.9236,True
+2026-12-03,Cooking Essentials,157,101.4801,True
+2026-12-03,Dairy,219,99.8778,True
+2026-12-03,Food Cupboard,355,102.1809,True
+2026-12-03,Fruits,30,104.4958,True
+2026-12-03,Household,19,100.0,True
+2026-12-03,Meats,112,101.5318,True
+2026-12-03,Rice,62,98.5752,True
+2026-12-03,Seafood,22,102.353,True
+2026-12-03,Snacks & Confectionery,370,103.4477,True
+2026-12-03,Vegetables,87,129.2896,True
+2026-12-04,Bakery,23,104.2442,True
+2026-12-04,Beverages,131,101.2684,True
+2026-12-04,Cooking Essentials,157,102.0989,True
+2026-12-04,Dairy,219,99.8618,True
+2026-12-04,Food Cupboard,355,102.1946,True
+2026-12-04,Fruits,30,101.9721,True
+2026-12-04,Household,19,100.0,True
+2026-12-04,Meats,112,102.7564,True
+2026-12-04,Rice,62,97.3742,True
+2026-12-04,Seafood,22,100.893,True
+2026-12-04,Snacks & Confectionery,370,103.4507,True
+2026-12-04,Vegetables,87,118.0137,True
+2026-12-05,Bakery,23,104.2442,True
+2026-12-05,Beverages,131,101.2684,True
+2026-12-05,Cooking Essentials,157,102.0989,True
+2026-12-05,Dairy,219,99.8618,True
+2026-12-05,Food Cupboard,355,102.1946,True
+2026-12-05,Fruits,30,101.9721,True
+2026-12-05,Household,19,100.0,True
+2026-12-05,Meats,112,102.7564,True
+2026-12-05,Rice,62,97.3742,True
+2026-12-05,Seafood,22,100.893,True
+2026-12-05,Snacks & Confectionery,370,103.4507,True
+2026-12-05,Vegetables,87,118.0137,True
+2026-12-06,Bakery,23,104.2442,True
+2026-12-06,Beverages,131,101.2684,True
+2026-12-06,Cooking Essentials,157,102.0989,True
+2026-12-06,Dairy,219,99.8618,True
+2026-12-06,Food Cupboard,355,102.1946,True
+2026-12-06,Fruits,30,101.9721,True
+2026-12-06,Household,19,100.0,True
+2026-12-06,Meats,112,102.7564,True
+2026-12-06,Rice,62,97.3742,True
+2026-12-06,Seafood,22,100.893,True
+2026-12-06,Snacks & Confectionery,370,103.4507,True
+2026-12-06,Vegetables,87,118.0137,True
+2026-12-07,Bakery,23,104.2442,True
+2026-12-07,Beverages,131,101.2684,True
+2026-12-07,Cooking Essentials,157,102.0989,True
+2026-12-07,Dairy,219,99.8618,True
+2026-12-07,Food Cupboard,355,102.1946,True
+2026-12-07,Fruits,30,101.9721,True
+2026-12-07,Household,19,100.0,True
+2026-12-07,Meats,112,102.7564,True
+2026-12-07,Rice,62,97.3742,True
+2026-12-07,Seafood,22,100.893,True
+2026-12-07,Snacks & Confectionery,370,103.4507,True
+2026-12-07,Vegetables,87,118.0137,True
+2026-12-08,Bakery,23,104.2442,True
+2026-12-08,Beverages,131,101.2684,True
+2026-12-08,Cooking Essentials,157,102.0989,True
+2026-12-08,Dairy,219,99.8618,True
+2026-12-08,Food Cupboard,355,102.1946,True
+2026-12-08,Fruits,30,101.9721,True
+2026-12-08,Household,19,100.0,True
+2026-12-08,Meats,112,102.7564,True
+2026-12-08,Rice,62,97.3742,True
+2026-12-08,Seafood,22,100.893,True
+2026-12-08,Snacks & Confectionery,370,103.4507,True
+2026-12-08,Vegetables,87,118.0137,True
+2026-12-09,Bakery,23,104.2442,True
+2026-12-09,Beverages,130,101.1899,True
+2026-12-09,Cooking Essentials,158,102.2475,True
+2026-12-09,Dairy,219,99.8476,True
+2026-12-09,Food Cupboard,355,102.2613,True
+2026-12-09,Fruits,30,102.1732,True
+2026-12-09,Household,19,100.0,True
+2026-12-09,Meats,112,102.8064,True
+2026-12-09,Rice,62,97.3742,True
+2026-12-09,Seafood,22,100.893,True
+2026-12-09,Snacks & Confectionery,370,103.3703,True
+2026-12-09,Vegetables,87,121.9345,True
+2026-12-10,Bakery,23,104.2442,True
+2026-12-10,Beverages,129,101.1992,True
+2026-12-10,Cooking Essentials,158,102.2475,True
+2026-12-10,Dairy,219,99.8814,True
+2026-12-10,Food Cupboard,355,102.2724,True
+2026-12-10,Fruits,30,102.2449,True
+2026-12-10,Household,19,100.0,True
+2026-12-10,Meats,112,102.8064,True
+2026-12-10,Rice,62,97.5265,True
+2026-12-10,Seafood,22,100.893,True
+2026-12-10,Snacks & Confectionery,370,103.3703,True
+2026-12-10,Vegetables,87,121.7379,True
+2026-12-11,Bakery,23,105.2742,True
+2026-12-11,Beverages,128,100.6782,True
+2026-12-11,Cooking Essentials,158,102.1638,True
+2026-12-11,Dairy,219,99.5778,True
+2026-12-11,Food Cupboard,355,102.0795,True
+2026-12-11,Fruits,30,102.5101,True
+2026-12-11,Household,19,100.0,True
+2026-12-11,Meats,112,102.8064,True
+2026-12-11,Rice,62,97.5265,True
+2026-12-11,Seafood,22,100.893,True
+2026-12-11,Snacks & Confectionery,370,103.1925,True
+2026-12-11,Vegetables,87,126.3228,True
+2026-12-12,Bakery,23,105.2742,True
+2026-12-12,Beverages,130,101.0115,True
+2026-12-12,Cooking Essentials,158,102.1446,True
+2026-12-12,Dairy,218,99.5945,True
+2026-12-12,Food Cupboard,354,102.1663,True
+2026-12-12,Fruits,30,97.9964,True
+2026-12-12,Household,19,100.0,True
+2026-12-12,Rice,62,97.5265,True
+2026-12-12,Seafood,22,100.893,True
+2026-12-12,Snacks & Confectionery,370,103.1925,True
+2026-12-12,Vegetables,87,123.8958,True
+2026-12-13,Bakery,23,105.2742,True
+2026-12-13,Beverages,130,101.0115,True
+2026-12-13,Cooking Essentials,158,102.1446,True
+2026-12-13,Dairy,218,99.6027,True
+2026-12-13,Food Cupboard,354,102.1663,True
+2026-12-13,Fruits,30,98.5469,True
+2026-12-13,Household,19,100.0,True
+2026-12-13,Rice,62,97.5265,True
+2026-12-13,Seafood,22,100.893,True
+2026-12-13,Snacks & Confectionery,370,103.1925,True
+2026-12-13,Vegetables,87,124.3223,True
+2026-12-14,Bakery,23,105.2742,True
+2026-12-14,Beverages,130,100.7692,True
+2026-12-14,Cooking Essentials,158,101.9845,True
+2026-12-14,Dairy,219,99.586,True
+2026-12-14,Food Cupboard,354,102.2417,True
+2026-12-14,Fruits,30,98.5469,True
+2026-12-14,Household,19,100.0,True
+2026-12-14,Rice,62,97.4449,True
+2026-12-14,Seafood,22,100.893,True
+2026-12-14,Snacks & Confectionery,370,103.2728,True
+2026-12-14,Vegetables,87,124.3223,True
+2026-12-15,Bakery,24,105.583,True
+2026-12-15,Beverages,130,100.7692,True
+2026-12-15,Cooking Essentials,158,101.9845,True
+2026-12-15,Dairy,218,99.6404,True
+2026-12-15,Food Cupboard,352,102.1939,True
+2026-12-15,Fruits,30,98.4151,True
+2026-12-15,Household,19,100.0,True
+2026-12-15,Rice,62,97.5265,True
+2026-12-15,Seafood,22,100.893,True
+2026-12-15,Snacks & Confectionery,368,103.2909,True
+2026-12-15,Vegetables,87,129.7923,True
+2026-12-16,Bakery,24,105.1205,True
+2026-12-16,Beverages,130,101.1188,True
+2026-12-16,Cooking Essentials,158,102.1907,True
+2026-12-16,Dairy,218,101.4561,True
+2026-12-16,Food Cupboard,351,103.1215,True
+2026-12-16,Fruits,30,98.4788,True
+2026-12-16,Household,19,100.0,True
+2026-12-16,Rice,62,97.5265,True
+2026-12-16,Seafood,22,100.893,True
+2026-12-16,Snacks & Confectionery,365,103.4377,True
+2026-12-16,Vegetables,87,134.5057,True
+2026-12-17,Bakery,24,104.4111,True
+2026-12-17,Beverages,131,100.7682,True
+2026-12-17,Cooking Essentials,158,102.1925,True
+2026-12-17,Dairy,218,99.8573,True
+2026-12-17,Food Cupboard,352,101.9189,True
+2026-12-17,Fruits,30,99.7403,True
+2026-12-17,Household,19,100.0,True
+2026-12-17,Rice,62,97.5107,True
+2026-12-17,Seafood,22,100.893,True
+2026-12-17,Snacks & Confectionery,365,103.1643,True
+2026-12-17,Vegetables,87,133.7814,True
+2026-12-18,Bakery,24,104.4111,True
+2026-12-18,Beverages,131,101.0535,True
+2026-12-18,Cooking Essentials,158,102.0974,True
+2026-12-18,Dairy,219,99.9089,True
+2026-12-18,Food Cupboard,352,102.0439,True
+2026-12-18,Fruits,30,98.5615,True
+2026-12-18,Household,19,100.0,True
+2026-12-18,Rice,62,97.4291,True
+2026-12-18,Seafood,22,100.893,True
+2026-12-18,Snacks & Confectionery,365,103.0871,True
+2026-12-18,Vegetables,87,134.4655,True
+2026-12-19,Bakery,24,104.4111,True
+2026-12-19,Beverages,131,101.0535,True
+2026-12-19,Cooking Essentials,158,102.0974,True
+2026-12-19,Dairy,219,99.9089,True
+2026-12-19,Food Cupboard,352,102.0439,True
+2026-12-19,Fruits,30,100.2732,True
+2026-12-19,Household,19,100.0,True
+2026-12-19,Rice,62,97.4291,True
+2026-12-19,Seafood,22,100.893,True
+2026-12-19,Snacks & Confectionery,365,103.0871,True
+2026-12-19,Vegetables,87,139.6145,True
+2026-12-20,Bakery,24,104.4111,True
+2026-12-20,Beverages,131,101.448,True
+2026-12-20,Cooking Essentials,158,102.0974,True
+2026-12-20,Dairy,219,100.0822,True
+2026-12-20,Food Cupboard,352,102.0439,True
+2026-12-20,Fruits,30,98.3453,True
+2026-12-20,Household,19,100.0,True
+2026-12-20,Rice,62,97.4291,True
+2026-12-20,Seafood,22,100.893,True
+2026-12-20,Snacks & Confectionery,365,103.0871,True
+2026-12-20,Vegetables,87,136.0177,True

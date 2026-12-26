@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cargills Grocery Price Index (GPI) — Sri Lanka Tracker & Forecast</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: #0b1120;
+      color: #e2e8f0;
+    }
+    .glass-card {
+      background: rgba(15, 23, 42, 0.8);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      backdrop-filter: blur(12px);
+    }
+    .tab-btn.active {
+      background: linear-gradient(to right, #10b981, #34d399);
+      color: #06281e;
+      font-weight: 700;
+    }
+    @keyframes glowPulse {
+      0%, 100% {
+        box-shadow: 0 0 18px rgba(251, 191, 36, 0.45), 0 0 36px rgba(245, 158, 11, 0.25);
+      }
+      50% {
+        box-shadow: 0 0 28px rgba(251, 191, 36, 0.78), 0 0 54px rgba(245, 158, 11, 0.45);
+      }
+    }
+    .pbi-glow-btn {
+      animation: glowPulse 2.6s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-emerald-500/30 selection:text-emerald-200">
+
+  <!-- Header -->
+  <header class="border-b border-slate-800/80 bg-gradient-to-br from-slate-950 via-slate-900 to-emerald-950">
+    <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+      <div class="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+        <div>
+          <div class="mb-3 inline-flex items-center gap-2 rounded-full border border-emerald-400/30 bg-emerald-500/10 px-3 py-1 text-xs font-semibold tracking-wide text-emerald-300 uppercase">
+            <span class="h-2 w-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            High-Frequency Retail Inflation &bull; Cargills GPI
+          </div>
+          <h1 class="text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
+            Cargills Grocery Price Index Dashboard
+          </h1>
+          <p class="mt-3 max-w-3xl text-sm leading-relaxed text-slate-300 sm:text-base">
+            Interactive daily, weekly, and monthly GPI tracking with Food vs. Non-Food splits, category-wise item explorer, CCPI comparison, and built-in trend forecasting.
+          </p>
+          <div class="mt-6 flex flex-wrap items-center gap-3">
+            <a
+              href="https://app.powerbi.com/groups/me/reports/7964a51a-21b5-41f7-aa9b-5d290450320b/e9227792ea0d7e196921?experience=power-bi"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="pbi-glow-btn inline-flex items-center gap-2.5 rounded-xl bg-gradient-to-r from-amber-400 to-yellow-300 px-5 py-3 text-sm font-bold text-slate-950 transition hover:scale-[1.02] hover:from-amber-300 hover:to-yellow-200"
+            >
+              <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 013 19.875v-6.75zM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V8.625zM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V4.125z" />
+              </svg>
+              Open Power BI Dashboard
+            </a>
+            <a
+              href="#items-explorer"
+              class="inline-flex items-center gap-2 rounded-xl border border-slate-700 bg-slate-800/80 px-4 py-3 text-sm font-semibold text-slate-200 transition hover:border-slate-500 hover:bg-slate-800"
+            >
+              Browse Items by Category
+            </a>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3">
+          <label class="cursor-pointer rounded-xl border border-emerald-400/40 bg-emerald-500/15 px-4 py-2.5 text-xs font-semibold text-emerald-200 transition hover:bg-emerald-500/25">
+            Load Local CSVs
+            <input id="localCsvInput" type="file" accept=".csv" multiple class="hidden" />
+          </label>
+          <span id="statusBadge" class="rounded-xl border border-slate-700 bg-slate-900/90 px-3.5 py-2.5 text-xs text-slate-300">
+            Checking ./data/ ...
+          </span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-7xl space-y-8 px-4 py-8 sm:px-6 lg:px-8">
+
+    <!-- KPI Cards -->
+    <section class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5">
+      <div class="glass-card rounded-2xl p-5">
+        <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Latest Overall GPI</p>
+        <p id="kpi-overall" class="mt-2 text-3xl font-extrabold text-white">—</p>
+        <p id="kpi-overall-date" class="mt-1 text-xs text-slate-400">Awaiting data</p>
+      </div>
+      <div class="glass-card rounded-2xl p-5">
+        <p class="text-xs font-semibold uppercase tracking-wider text-emerald-400">Latest Food GPI</p>
+        <p id="kpi-food" class="mt-2 text-3xl font-extrabold text-emerald-300">—</p>
+        <p class="mt-1 text-xs text-slate-400">Food basket index</p>
+      </div>
+      <div class="glass-card rounded-2xl p-5">
+        <p class="text-xs font-semibold uppercase tracking-wider text-sky-400">Latest Non-Food GPI</p>
+        <p id="kpi-nonfood" class="mt-2 text-3xl font-extrabold text-sky-300">—</p>
+        <p class="mt-1 text-xs text-slate-400">Non-food basket index</p>
+      </div>
+      <div class="glass-card rounded-2xl p-5">
+        <p class="text-xs font-semibold uppercase tracking-wider text-amber-400">Period Delta</p>
+        <p id="kpi-delta" class="mt-2 text-3xl font-extrabold text-amber-300">—</p>
+        <p class="mt-1 text-xs text-slate-400">First to latest obs.</p>
+      </div>
+      <div class="glass-card rounded-2xl p-5">
+        <p class="text-xs font-semibold uppercase tracking-wider text-purple-400">Tracked Items</p>
+        <p id="kpi-items" class="mt-2 text-3xl font-extrabold text-purple-300">—</p>
+        <p id="kpi-cats" class="mt-1 text-xs text-slate-400">Across categories</p>
+      </div>
+    </section>
+
+    <!-- Primary GPI Trend (Daily / Weekly / Monthly Switcher) -->
+    <section class="glass-card rounded-2xl p-6">
+      <div class="mb-5 flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
+        <div>
+          <h2 class="text-lg font-bold text-white">Overall GPI Trend</h2>
+          <p class="text-xs text-slate-400">Switch granularity between Daily, Weekly, and Monthly series</p>
+        </div>
+        <div class="inline-flex rounded-xl border border-slate-800 bg-slate-950 p-1">
+          <button class="tab-btn active rounded-lg px-3.5 py-1.5 text-xs text-slate-300" data-freq="daily">Daily</button>
+          <button class="tab-btn rounded-lg px-3.5 py-1.5 text-xs text-slate-300" data-freq="weekly">Weekly</button>
+          <button class="tab-btn rounded-lg px-3.5 py-1.5 text-xs text-slate-300" data-freq="monthly">Monthly</button>
+        </div>
+      </div>
+      <div class="relative h-80">
+        <canvas id="overallTrendChart"></canvas>
+      </div>
+    </section>
+
+    <!-- Forecasting Section -->
+    <section class="glass-card rounded-2xl border-purple-500/30 p-6">
+      <div class="mb-5 flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
+        <div>
+          <div class="mb-1 inline-flex items-center gap-2 rounded-full bg-purple-500/15 px-2.5 py-0.5 text-[11px] font-semibold text-purple-300">
+            Linear Trend Forecast
+          </div>
+          <h2 class="text-lg font-bold text-white">Overall GPI Forecast</h2>
+          <p id="forecastSummary" class="text-xs text-slate-400">Projected next periods based on the currently selected Overall GPI series</p>
+        </div>
+        <div class="flex items-center gap-2">
+          <label for="forecastHorizon" class="text-xs text-slate-400">Horizon:</label>
+          <select
+            id="forecastHorizon"
+            class="rounded-xl border border-slate-700 bg-slate-900 px-3 py-2 text-xs font-semibold text-white focus:border-purple-400 focus:outline-none"
+          >
+            <option value="7">Next 7 periods</option>
+            <option value="14" selected>Next 14 periods</option>
+            <option value="30">Next 30 periods</option>
+          </select>
+        </div>
+      </div>
+      <div class="relative h-80">
+        <canvas id="forecastChart"></canvas>
+      </div>
+      <div class="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-3">
+        <div class="rounded-xl border border-slate-800 bg-slate-900/80 p-3.5">
+          <p class="text-xs text-slate-400">Next Period Estimate</p>
+          <p id="fc-next" class="mt-1 text-xl font-bold text-purple-300">—</p>
+        </div>
+        <div class="rounded-xl border border-slate-800 bg-slate-900/80 p-3.5">
+          <p class="text-xs text-slate-400">End-of-Horizon Estimate</p>
+          <p id="fc-end" class="mt-1 text-xl font-bold text-white">—</p>
+        </div>
+        <div class="rounded-xl border border-slate-800 bg-slate-900/80 p-3.5">
+          <p class="text-xs text-slate-400">Slope per Period</p>
+          <p id="fc-slope" class="mt-1 text-xl font-bold text-emerald-300">—</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Secondary Charts Grid -->
+    <section class="grid grid-cols-1 gap-6 lg:grid-cols-2">
+      <div class="glass-card rounded-2xl p-6">
+        <div class="mb-4">
+          <h3 class="text-base font-bold text-white">Food vs. Non-Food GPI</h3>
+          <p class="text-xs text-slate-400">Daily comparison from cargills_gpi_food_nonfood_daily.csv</p>
+        </div>
+        <div class="relative h-72">
+          <canvas id="foodNonFoodChart"></canvas>
+        </div>
+      </div>
+
+      <div class="glass-card rounded-2xl p-6">
+        <div class="mb-4">
+          <h3 class="text-base font-bold text-white">CCPI Food Index Benchmark</h3>
+          <p class="text-xs text-slate-400">Loaded from ccpi_food_index.csv</p>
+        </div>
+        <div class="relative h-72">
+          <canvas id="ccpiChart"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category-wise GPI Breakdown -->
+    <section class="glass-card rounded-2xl p-6">
+      <div class="mb-5 flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
+        <div>
+          <h3 class="text-lg font-bold text-white">Category-wise GPI Trend</h3>
+          <p class="text-xs text-slate-400">Select a category from cargills_category_gpi_by_day.csv</p>
+        </div>
+        <select
+          id="categorySelect"
+          class="rounded-xl border border-slate-700 bg-slate-900 px-4 py-2 text-sm text-white focus:border-emerald-400 focus:outline-none"
+        >
+          <option value="">No category data loaded</option>
+        </select>
+      </div>
+      <div class="relative h-80">
+        <canvas id="categoryChart"></canvas>
+      </div>
+    </section>
+
+    <!-- Category-wise Item Count & Item Names Explorer -->
+    <section id="items-explorer" class="glass-card rounded-2xl p-6">
+      <div class="mb-6 flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
+        <div>
+          <h3 class="text-lg font-bold text-white">Category-wise Item Count &amp; Item Names</h3>
+          <p class="text-xs text-slate-400">Loaded from cargills_base_price_2026_08.csv — inspect exact item counts and filter items per category</p>
+        </div>
+        <span id="itemFilterCount" class="rounded-full bg-slate-800 px-3 py-1 text-xs font-semibold text-slate-300">
+          0 items shown
+        </span>
+      </div>
+
+      <div class="mb-8 relative h-72">
+        <canvas id="categoryCountChart"></canvas>
+      </div>
+
+      <div class="mb-4 flex flex-col gap-3 sm:flex-row sm:items-center">
+        <input
+          id="itemSearchInput"
+          type="text"
+          placeholder="Search item name..."
+          class="w-full rounded-xl border border-slate-700 bg-slate-900 px-4 py-2 text-sm text-white placeholder-slate-400 focus:border-emerald-400 focus:outline-none sm:w-72"
+        />
+        <select
+          id="itemCategoryFilter"
+          class="rounded-xl border border-slate-700 bg-slate-900 px-4 py-2 text-sm text-white focus:border-emerald-400 focus:outline-none"
+        >
+          <option value="All">All Categories</option>
+        </select>
+      </div>
+
+      <div class="max-h-96 overflow-auto rounded-xl border border-slate-800">
+        <table class="w-full min-w-[600px] text-left text-sm">
+          <thead class="sticky top-0 bg-slate-900 text-xs uppercase tracking-wider text-slate-400">
+            <tr>
+              <th class="px-4 py-3">#</th>
+              <th class="px-4 py-3">Item Name</th>
+              <th class="px-4 py-3">Category</th>
+              <th class="px-4 py-3 text-right">Base Price</th>
+            </tr>
+          </thead>
+          <tbody id="itemTableBody" class="divide-y divide-slate-800/70">
+            <tr>
+              <td colspan="4" class="px-4 py-6 text-center text-slate-400">
+                Upload or place <code>cargills_base_price_2026_08.csv</code> inside <code>./data/</code> to view item counts and names.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="border-t border-slate-800/80 py-7 text-center text-xs text-slate-500">
+    Cargills GPI Dashboard &bull; Reads lightweight CSVs from <code>./data/</code> (or local file picker) &bull; Integrated with Power BI
+  </footer>
+
+  <script>
+    const state = {
+      freq: "daily",
+      horizon: 14,
+      daily: [],
+      weekly: [],
+      monthly: [],
+      foodNonFood: [],
+      ccpi: [],
+      categoryRows: [],
+      baseItems: []
+    };
+
+    const charts = {};
+
+    Chart.defaults.color = "#94a3b8";
+    Chart.defaults.borderColor = "rgba(148, 163, 184, 0.12)";
+    Chart.defaults.font.family = "'Inter', sans-serif";
+
+    const pickDate = (row) => {
+      const keys = Object.keys(row);
+      const match = keys.find(k => /date|month|week|period|day/i.test(k));
+      return match ? row[match] : "";
+    };
+
+    const pickKey = (row, regex) => Object.keys(row || {}).find(k => regex.test(k));
+
+    const pickNumber = (row, preferred = []) => {
+      const keys = Object.keys(row);
+      for (const p of preferred) {
+        const found = keys.find(k => k.toLowerCase().includes(p.toLowerCase()));
+        if (found !== undefined && row[found] !== "" && !Number.isNaN(Number(row[found]))) {
+          return Number(row[found]);
+        }
+      }
+      for (const k of keys) {
+        if (!/date|month|week|period|day|category|item|name/i.test(k)) {
+          const val = Number(row[k]);
+          if (!Number.isNaN(val)) return val;
+        }
+      }
+      return null;
+    };
+
+    function parseCsvUrl(url) {
+      return new Promise((resolve) => {
+        Papa.parse(url, {
+          download: true,
+          header: true,
+          skipEmptyLines: true,
+          complete: (res) => resolve(res.data || []),
+          error: () => resolve([])
+        });
+      });
+    }
+
+    function parseCsvFile(file) {
+      return new Promise((resolve) => {
+        Papa.parse(file, {
+          header: true,
+          skipEmptyLines: true,
+          complete: (res) => resolve({ name: file.name, data: res.data || [] }),
+          error: () => resolve({ name: file.name, data: [] })
+        });
+      });
+    }
+
+    function upsertChart(id, config) {
+      if (charts[id]) charts[id].destroy();
+      const ctx = document.getElementById(id).getContext("2d");
+      charts[id] = new Chart(ctx, config);
+    }
+
+    function linearRegressionForecast(values, horizon) {
+      const n = values.length;
+      if (n < 2) return { slope: 0, intercept: values[0] || 0, preds: [] };
+      let sumX = 0, sumY = 0, sumXY = 0, sumXX = 0;
+      for (let i = 0; i < n; i++) {
+        sumX += i;
+        sumY += values[i];
+        sumXY += i * values[i];
+        sumXX += i * i;
+      }
+      const denom = n * sumXX - sumX * sumX;
+      const slope = denom === 0 ? 0 : (n * sumXY - sumX * sumY) / denom;
+      const intercept = (sumY - slope * sumX) / n;
+      const preds = [];
+      for (let h = 1; h <= horizon; h++) {
+        preds.push(intercept + slope * (n - 1 + h));
+      }
+      return { slope, intercept, preds };
+    }
+
+    function renderAll() {
+      const seriesMap = {
+        daily: state.daily,
+        weekly: state.weekly,
+        monthly: state.monthly
+      };
+      const primary = seriesMap[state.freq].length ? seriesMap[state.freq] : state.daily;
+
+      const labels = primary.map(pickDate);
+      const values = primary.map(r => pickNumber(r, ["gpi", "overall", "index", "value"]));
+
+      // 1. Overall Trend
+      upsertChart("overallTrendChart", {
+        type: "line",
+        data: {
+          labels,
+          datasets: [{
+            label: `Overall GPI (${state.freq})`,
+            data: values,
+            borderColor: "#34d399",
+            backgroundColor: "rgba(52, 211, 153, 0.14)",
+            borderWidth: 2.5,
+            pointRadius: primary.length > 60 ? 1.5 : 3.5,
+            fill: true,
+            tension: 0.3
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: false } }
+        }
+      });
+
+      // KPIs
+      const validPairs = labels.map((l, i) => ({ l, v: values[i] })).filter(p => p.v !== null);
+      if (validPairs.length) {
+        const first = validPairs[0].v;
+        const last = validPairs[validPairs.length - 1].v;
+        const delta = ((last - first) / first) * 100;
+        document.getElementById("kpi-overall").textContent = last.toFixed(2);
+        document.getElementById("kpi-overall-date").textContent = `As of ${validPairs[validPairs.length - 1].l || "latest"}`;
+        document.getElementById("kpi-delta").textContent = `${delta >= 0 ? "+" : ""}${delta.toFixed(2)}%`;
+
+        // 2. Forecast Chart
+        const yVals = validPairs.map(p => p.v);
+        const hLabels = validPairs.map(p => p.l);
+        const horizon = state.horizon;
+        const { slope, preds } = linearRegressionForecast(yVals, horizon);
+
+        const futureLabels = Array.from({ length: horizon }, (_, i) => `F+${i + 1}`);
+        const combinedLabels = [...hLabels, ...futureLabels];
+        const actualSeries = [...yVals, ...Array(horizon).fill(null)];
+        const forecastSeries = [...Array(yVals.length - 1).fill(null), yVals[yVals.length - 1], ...preds];
+
+        upsertChart("forecastChart", {
+          type: "line",
+          data: {
+            labels: combinedLabels,
+            datasets: [
+              {
+                label: "Actual GPI",
+                data: actualSeries,
+                borderColor: "#34d399",
+                borderWidth: 2.2,
+                pointRadius: 1.5,
+                tension: 0.25
+              },
+              {
+                label: `Forecast (+${horizon})`,
+                data: forecastSeries,
+                borderColor: "#c084fc",
+                borderDash: [6, 5],
+                borderWidth: 2.4,
+                pointRadius: 2.5,
+                tension: 0.25
+              }
+            ]
+          },
+          options: { responsive: true, maintainAspectRatio: false }
+        });
+
+        document.getElementById("fc-next").textContent = preds.length ? preds[0].toFixed(2) : "—";
+        document.getElementById("fc-end").textContent = preds.length ? preds[preds.length - 1].toFixed(2) : "—";
+        document.getElementById("fc-slope").textContent = `${slope >= 0 ? "+" : ""}${slope.toFixed(4)}`;
+      }
+
+      // 3. Food vs Non-Food
+      if (state.foodNonFood.length) {
+        const fnfLabels = state.foodNonFood.map(pickDate);
+        const foodVals = state.foodNonFood.map(r => pickNumber(r, ["food_gpi", "food"]));
+        const nonFoodVals = state.foodNonFood.map(r => pickNumber(r, ["non_food", "nonfood"]));
+
+        const latestFood = foodVals.filter(v => v !== null).pop();
+        const latestNonFood = nonFoodVals.filter(v => v !== null).pop();
+        if (latestFood !== undefined) document.getElementById("kpi-food").textContent = latestFood.toFixed(2);
+        if (latestNonFood !== undefined) document.getElementById("kpi-nonfood").textContent = latestNonFood.toFixed(2);
+
+        upsertChart("foodNonFoodChart", {
+          type: "line",
+          data: {
+            labels: fnfLabels,
+            datasets: [
+              { label: "Food GPI", data: foodVals, borderColor: "#10b981", borderWidth: 2, pointRadius: 1.5, tension: 0.3 },
+              { label: "Non-Food GPI", data: nonFoodVals, borderColor: "#38bdf8", borderWidth: 2, pointRadius: 1.5, tension: 0.3 }
+            ]
+          },
+          options: { responsive: true, maintainAspectRatio: false }
+        });
+      }
+
+      // 4. CCPI Food Index
+      if (state.ccpi.length) {
+        const ccpiLabels = state.ccpi.map(pickDate);
+        const ccpiVals = state.ccpi.map(r => pickNumber(r, ["ccpi", "food", "index", "value"]));
+        upsertChart("ccpiChart", {
+          type: "bar",
+          data: {
+            labels: ccpiLabels,
+            datasets: [{
+              label: "CCPI Food Index",
+              data: ccpiVals,
+              backgroundColor: "rgba(251, 191, 36, 0.72)",
+              borderRadius: 6
+            }]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: { legend: { display: false } }
+          }
+        });
+      }
+
+      populateCategoryDropdown();
+      renderItemsExplorer();
+    }
+
+    function populateCategoryDropdown() {
+      const select = document.getElementById("categorySelect");
+      const rows = state.categoryRows;
+      if (!rows.length) return;
+
+      const keys = Object.keys(rows[0]);
+      const catCol = keys.find(k => /category|group|class/i.test(k));
+
+      if (catCol) {
+        const categories = [...new Set(rows.map(r => r[catCol]).filter(Boolean))];
+        const current = select.value;
+        select.innerHTML = categories.map(c => `<option value="${c}">${c}</option>`).join("");
+        if (categories.includes(current)) select.value = current;
+        renderCategoryChart(select.value, catCol);
+      } else {
+        const numericCols = keys.filter(k => !/date|day|month|week/i.test(k));
+        const current = select.value;
+        select.innerHTML = numericCols.map(c => `<option value="${c}">${c}</option>`).join("");
+        if (numericCols.includes(current)) select.value = current;
+        renderCategoryChart(select.value, null);
+      }
+    }
+
+    function renderCategoryChart(selected, catCol) {
+      const rows = state.categoryRows;
+      if (!rows.length || !selected) return;
+
+      let labels = [];
+      let values = [];
+
+      if (catCol) {
+        const filtered = rows.filter(r => r[catCol] === selected);
+        labels = filtered.map(pickDate);
+        values = filtered.map(r => pickNumber(r, ["gpi", "index", "value"]));
+      } else {
+        labels = rows.map(pickDate);
+        values = rows.map(r => Number(r[selected]));
+      }
+
+      upsertChart("categoryChart", {
+        type: "line",
+        data: {
+          labels,
+          datasets: [{
+            label: selected,
+            data: values,
+            borderColor: "#a78bfa",
+            backgroundColor: "rgba(167, 139, 250, 0.14)",
+            borderWidth: 2.2,
+            pointRadius: 1.5,
+            fill: true,
+            tension: 0.3
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: false } }
+        }
+      });
+    }
+
+    function renderItemsExplorer() {
+      const items = state.baseItems;
+      if (!items.length) return;
+
+      const sample = items[0];
+      const nameCol = pickKey(sample, /item|product|name|title/i) || Object.keys(sample)[0];
+      const catCol = pickKey(sample, /category|group|class|dept/i);
+      const priceCol = pickKey(sample, /price|base|value|lkr/i);
+
+      const counts = {};
+      items.forEach(row => {
+        const cat = (catCol && row[catCol] ? String(row[catCol]).trim() : "Uncategorized") || "Uncategorized";
+        counts[cat] = (counts[cat] || 0) + 1;
+      });
+
+      const sortedCats = Object.entries(counts).sort((a, b) => b[1] - a[1]);
+      document.getElementById("kpi-items").textContent = items.length.toLocaleString();
+      document.getElementById("kpi-cats").textContent = `Across ${sortedCats.length} categories`;
+
+      // Category Item Count Bar Chart
+      upsertChart("categoryCountChart", {
+        type: "bar",
+        data: {
+          labels: sortedCats.map(([c]) => c),
+          datasets: [{
+            label: "Item Count",
+            data: sortedCats.map(([, n]) => n),
+            backgroundColor: "rgba(56, 189, 248, 0.72)",
+            borderRadius: 6
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: false } }
+        }
+      });
+
+      // Populate category dropdown
+      const filterEl = document.getElementById("itemCategoryFilter");
+      const currentVal = filterEl.value;
+      filterEl.innerHTML = `<option value="All">All Categories (${items.length})</option>` +
+        sortedCats.map(([c, n]) => `<option value="${c}">${c} (${n})</option>`).join("");
+      if (currentVal && (currentVal === "All" || counts[currentVal])) {
+        filterEl.value = currentVal;
+      }
+
+      renderItemTable(nameCol, catCol, priceCol);
+    }
+
+    function renderItemTable(nameCol, catCol, priceCol) {
+      const items = state.baseItems;
+      if (!items.length) return;
+      const sample = items[0];
+      nameCol = nameCol || pickKey(sample, /item|product|name|title/i) || Object.keys(sample)[0];
+      catCol = catCol || pickKey(sample, /category|group|class|dept/i);
+      priceCol = priceCol || pickKey(sample, /price|base|value|lkr/i);
+
+      const q = document.getElementById("itemSearchInput").value.trim().toLowerCase();
+      const catFilter = document.getElementById("itemCategoryFilter").value;
+
+      const filtered = items.filter(r => {
+        const name = String(r[nameCol] || "");
+        const cat = catCol && r[catCol] ? String(r[catCol]).trim() : "Uncategorized";
+        return (!q || name.toLowerCase().includes(q) || cat.toLowerCase().includes(q)) &&
+               (catFilter === "All" || cat === catFilter);
+      });
+
+      document.getElementById("itemFilterCount").textContent = `${filtered.length} items shown`;
+      const tbody = document.getElementById("itemTableBody");
+      tbody.innerHTML = filtered.slice(0, 500).map((r, i) => {
+        const name = r[nameCol] || "—";
+        const cat = catCol && r[catCol] ? r[catCol] : "Uncategorized";
+        const price = priceCol && r[priceCol] !== undefined && r[priceCol] !== "" ? Number(r[priceCol]).toFixed(2) : "—";
+        return `
+          <tr class="transition hover:bg-slate-800/45">
+            <td class="px-4 py-2.5 text-slate-500">${i + 1}</td>
+            <td class="px-4 py-2.5 font-medium text-white">${name}</td>
+            <td class="px-4 py-2.5">
+              <span class="rounded-full bg-slate-800 px-2.5 py-0.5 text-xs text-slate-300">${cat}</span>
+            </td>
+            <td class="px-4 py-2.5 text-right font-semibold text-emerald-300">${price}</td>
+          </tr>
+        `;
+      }).join("");
+    }
+
+    async function loadFromRepo() {
+      const [overallDaily, gpiDaily, fnf, weekly, monthly, category, ccpi, baseItems] = await Promise.all([
+        parseCsvUrl("./data/cargills_gpi_overall_daily.csv"),
+        parseCsvUrl("./data/cargills_gpi_daily.csv"),
+        parseCsvUrl("./data/cargills_gpi_food_nonfood_daily.csv"),
+        parseCsvUrl("./data/cargills_gpi_weekly.csv"),
+        parseCsvUrl("./data/cargills_gpi_monthly.csv"),
+        parseCsvUrl("./data/cargills_category_gpi_by_day.csv"),
+        parseCsvUrl("./data/ccpi_food_index.csv"),
+        parseCsvUrl("./data/cargills_base_price_2026_08.csv")
+      ]);
+
+      state.daily = overallDaily.length ? overallDaily : gpiDaily;
+      state.foodNonFood = fnf;
+      state.weekly = weekly;
+      state.monthly = monthly;
+      state.categoryRows = category;
+      state.ccpi = ccpi;
+      state.baseItems = baseItems;
+
+      const loadedCount = [state.daily, state.foodNonFood, state.weekly, state.monthly, state.categoryRows, state.ccpi, state.baseItems]
+        .filter(arr => arr.length > 0).length;
+
+      document.getElementById("statusBadge").textContent = loadedCount
+        ? `Loaded ${loadedCount} CSV dataset(s) from ./data/`
+        : "No ./data/ CSVs found — use Load Local CSVs";
+
+      renderAll();
+    }
+
+    // Event Listeners
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        state.freq = btn.dataset.freq;
+        renderAll();
+      });
+    });
+
+    document.getElementById("forecastHorizon").addEventListener("change", (e) => {
+      state.horizon = Number(e.target.value);
+      renderAll();
+    });
+
+    document.getElementById("categorySelect").addEventListener("change", populateCategoryDropdown);
+    document.getElementById("itemSearchInput").addEventListener("input", () => renderItemTable());
+    document.getElementById("itemCategoryFilter").addEventListener("change", () => renderItemTable());
+
+    document.getElementById("localCsvInput").addEventListener("change", async (e) => {
+      const files = [...e.target.files];
+      if (!files.length) return;
+      const parsed = await Promise.all(files.map(parseCsvFile));
+
+      for (const { name, data } of parsed) {
+        const lower = name.toLowerCase();
+        if (lower.includes("overall_daily") || (lower.includes("gpi_daily") && !state.daily.length)) state.daily = data;
+        if (lower.includes("food_nonfood")) state.foodNonFood = data;
+        if (lower.includes("weekly")) state.weekly = data;
+        if (lower.includes("monthly")) state.monthly = data;
+        if (lower.includes("category")) state.categoryRows = data;
+        if (lower.includes("ccpi")) state.ccpi = data;
+        if (lower.includes("base_price")) state.baseItems = data;
+      }
+
+      document.getElementById("statusBadge").textContent = `Loaded ${files.length} local CSV file(s)`;
+      renderAll();
+    });
+
+    loadFromRepo();
+  </script>
+</body>
+</html>
